@@ -1,0 +1,1283 @@
+[
+  {
+    "text": "Deixar",
+    "startMs": 0,
+    "endMs": 460,
+    "timestampMs": 230,
+    "confidence": 0.802
+  },
+  {
+    "text": " todo",
+    "startMs": 460,
+    "endMs": 840,
+    "timestampMs": 650,
+    "confidence": 0.942
+  },
+  {
+    "text": " o",
+    "startMs": 840,
+    "endMs": 1020,
+    "timestampMs": 930,
+    "confidence": 0.768
+  },
+  {
+    "text": " seu",
+    "startMs": 1020,
+    "endMs": 1100,
+    "timestampMs": 1060,
+    "confidence": 0.983
+  },
+  {
+    "text": " patrimônio",
+    "startMs": 1100,
+    "endMs": 1660,
+    "timestampMs": 1380,
+    "confidence": 0.996
+  },
+  {
+    "text": " exposto",
+    "startMs": 1660,
+    "endMs": 2040,
+    "timestampMs": 1850,
+    "confidence": 0.993
+  },
+  {
+    "text": " ao",
+    "startMs": 2040,
+    "endMs": 2240,
+    "timestampMs": 2140,
+    "confidence": 0.998
+  },
+  {
+    "text": " mesmo",
+    "startMs": 2240,
+    "endMs": 2580,
+    "timestampMs": 2410,
+    "confidence": 0.998
+  },
+  {
+    "text": " país",
+    "startMs": 2580,
+    "endMs": 3020,
+    "timestampMs": 2800,
+    "confidence": 0.995
+  },
+  {
+    "text": " e",
+    "startMs": 3020,
+    "endMs": 3340,
+    "timestampMs": 3180,
+    "confidence": 0.836
+  },
+  {
+    "text": " a",
+    "startMs": 3340,
+    "endMs": 3460,
+    "timestampMs": 3400,
+    "confidence": 0.793
+  },
+  {
+    "text": " mesma",
+    "startMs": 3460,
+    "endMs": 3800,
+    "timestampMs": 3630,
+    "confidence": 0.986
+  },
+  {
+    "text": " moeda",
+    "startMs": 3800,
+    "endMs": 4260,
+    "timestampMs": 4030,
+    "confidence": 0.995
+  },
+  {
+    "text": " é",
+    "startMs": 4260,
+    "endMs": 4660,
+    "timestampMs": 4460,
+    "confidence": 0.915
+  },
+  {
+    "text": " um",
+    "startMs": 4660,
+    "endMs": 4820,
+    "timestampMs": 4740,
+    "confidence": 0.995
+  },
+  {
+    "text": " risco",
+    "startMs": 4820,
+    "endMs": 5080,
+    "timestampMs": 4950,
+    "confidence": 0.998
+  },
+  {
+    "text": " que",
+    "startMs": 5080,
+    "endMs": 5240,
+    "timestampMs": 5160,
+    "confidence": 0.995
+  },
+  {
+    "text": " você",
+    "startMs": 5240,
+    "endMs": 5500,
+    "timestampMs": 5370,
+    "confidence": 0.992
+  },
+  {
+    "text": " não",
+    "startMs": 5500,
+    "endMs": 5840,
+    "timestampMs": 5670,
+    "confidence": 0.996
+  },
+  {
+    "text": " precisa",
+    "startMs": 5840,
+    "endMs": 6360,
+    "timestampMs": 6100,
+    "confidence": 0.998
+  },
+  {
+    "text": " mais",
+    "startMs": 6360,
+    "endMs": 6600,
+    "timestampMs": 6480,
+    "confidence": 0.997
+  },
+  {
+    "text": " correr.",
+    "startMs": 6600,
+    "endMs": 6860,
+    "timestampMs": 6730,
+    "confidence": 0.998
+  },
+  {
+    "text": " Na",
+    "startMs": 7320,
+    "endMs": 7560,
+    "timestampMs": 7440,
+    "confidence": 0.984
+  },
+  {
+    "text": " Meridian",
+    "startMs": 7560,
+    "endMs": 7860,
+    "timestampMs": 7710,
+    "confidence": 0.942
+  },
+  {
+    "text": " Blue,",
+    "startMs": 7860,
+    "endMs": 8220,
+    "timestampMs": 8040,
+    "confidence": 0.881
+  },
+  {
+    "text": " você",
+    "startMs": 8500,
+    "endMs": 8640,
+    "timestampMs": 8570,
+    "confidence": 0.991
+  },
+  {
+    "text": " investe",
+    "startMs": 8640,
+    "endMs": 9140,
+    "timestampMs": 8890,
+    "confidence": 0.992
+  },
+  {
+    "text": " em",
+    "startMs": 9140,
+    "endMs": 9240,
+    "timestampMs": 9190,
+    "confidence": 0.994
+  },
+  {
+    "text": " dólar",
+    "startMs": 9240,
+    "endMs": 9740,
+    "timestampMs": 9490,
+    "confidence": 0.997
+  },
+  {
+    "text": " através",
+    "startMs": 9740,
+    "endMs": 10020,
+    "timestampMs": 9880,
+    "confidence": 0.955
+  },
+  {
+    "text": " de",
+    "startMs": 10020,
+    "endMs": 10300,
+    "timestampMs": 10160,
+    "confidence": 0.998
+  },
+  {
+    "text": " cotas",
+    "startMs": 10300,
+    "endMs": 10720,
+    "timestampMs": 10510,
+    "confidence": 0.992
+  },
+  {
+    "text": " de",
+    "startMs": 10720,
+    "endMs": 10840,
+    "timestampMs": 10780,
+    "confidence": 0.993
+  },
+  {
+    "text": " operações",
+    "startMs": 10840,
+    "endMs": 11260,
+    "timestampMs": 11050,
+    "confidence": 0.997
+  },
+  {
+    "text": " reais",
+    "startMs": 11260,
+    "endMs": 11680,
+    "timestampMs": 11470,
+    "confidence": 0.998
+  },
+  {
+    "text": " e",
+    "startMs": 11680,
+    "endMs": 12040,
+    "timestampMs": 11860,
+    "confidence": 0.991
+  },
+  {
+    "text": " consolidadas",
+    "startMs": 12040,
+    "endMs": 12940,
+    "timestampMs": 12490,
+    "confidence": 0.929
+  },
+  {
+    "text": " de",
+    "startMs": 12940,
+    "endMs": 13160,
+    "timestampMs": 13050,
+    "confidence": 0.995
+  },
+  {
+    "text": " comércio",
+    "startMs": 13160,
+    "endMs": 13620,
+    "timestampMs": 13390,
+    "confidence": 0.955
+  },
+  {
+    "text": " exterior,",
+    "startMs": 13620,
+    "endMs": 14020,
+    "timestampMs": 13820,
+    "confidence": 0.992
+  },
+  {
+    "text": " como",
+    "startMs": 14340,
+    "endMs": 14640,
+    "timestampMs": 14490,
+    "confidence": 0.995
+  },
+  {
+    "text": " um",
+    "startMs": 14640,
+    "endMs": 14820,
+    "timestampMs": 14730,
+    "confidence": 0.913
+  },
+  {
+    "text": " embarque",
+    "startMs": 14820,
+    "endMs": 15300,
+    "timestampMs": 15060,
+    "confidence": 0.991
+  },
+  {
+    "text": " de",
+    "startMs": 15300,
+    "endMs": 15480,
+    "timestampMs": 15390,
+    "confidence": 0.999
+  },
+  {
+    "text": " óleo",
+    "startMs": 15480,
+    "endMs": 15660,
+    "timestampMs": 15570,
+    "confidence": 0.977
+  },
+  {
+    "text": " de",
+    "startMs": 15660,
+    "endMs": 15820,
+    "timestampMs": 15740,
+    "confidence": 0.988
+  },
+  {
+    "text": " soja",
+    "startMs": 15820,
+    "endMs": 16280,
+    "timestampMs": 16050,
+    "confidence": 0.966
+  },
+  {
+    "text": " saindo",
+    "startMs": 16280,
+    "endMs": 16640,
+    "timestampMs": 16460,
+    "confidence": 0.97
+  },
+  {
+    "text": " do",
+    "startMs": 16640,
+    "endMs": 16800,
+    "timestampMs": 16720,
+    "confidence": 0.992
+  },
+  {
+    "text": " Brasil",
+    "startMs": 16800,
+    "endMs": 17120,
+    "timestampMs": 16960,
+    "confidence": 0.994
+  },
+  {
+    "text": " e",
+    "startMs": 17120,
+    "endMs": 17500,
+    "timestampMs": 17310,
+    "confidence": 0.969
+  },
+  {
+    "text": " indo",
+    "startMs": 17500,
+    "endMs": 17700,
+    "timestampMs": 17600,
+    "confidence": 1.0
+  },
+  {
+    "text": " direto",
+    "startMs": 17700,
+    "endMs": 18240,
+    "timestampMs": 17970,
+    "confidence": 0.994
+  },
+  {
+    "text": " para",
+    "startMs": 18240,
+    "endMs": 18440,
+    "timestampMs": 18340,
+    "confidence": 0.98
+  },
+  {
+    "text": " Miami,",
+    "startMs": 18440,
+    "endMs": 18860,
+    "timestampMs": 18650,
+    "confidence": 0.955
+  },
+  {
+    "text": " participando",
+    "startMs": 19220,
+    "endMs": 19900,
+    "timestampMs": 19560,
+    "confidence": 0.995
+  },
+  {
+    "text": " dos",
+    "startMs": 19900,
+    "endMs": 20120,
+    "timestampMs": 20010,
+    "confidence": 0.979
+  },
+  {
+    "text": " lucros",
+    "startMs": 20120,
+    "endMs": 20500,
+    "timestampMs": 20310,
+    "confidence": 0.995
+  },
+  {
+    "text": " de",
+    "startMs": 20500,
+    "endMs": 20680,
+    "timestampMs": 20590,
+    "confidence": 0.998
+  },
+  {
+    "text": " um",
+    "startMs": 20680,
+    "endMs": 20780,
+    "timestampMs": 20730,
+    "confidence": 0.997
+  },
+  {
+    "text": " mercado",
+    "startMs": 20780,
+    "endMs": 21140,
+    "timestampMs": 20960,
+    "confidence": 0.999
+  },
+  {
+    "text": " que",
+    "startMs": 21140,
+    "endMs": 21400,
+    "timestampMs": 21270,
+    "confidence": 0.992
+  },
+  {
+    "text": " movimenta",
+    "startMs": 21400,
+    "endMs": 22040,
+    "timestampMs": 21720,
+    "confidence": 0.851
+  },
+  {
+    "text": " o",
+    "startMs": 22040,
+    "endMs": 22080,
+    "timestampMs": 22060,
+    "confidence": 0.998
+  },
+  {
+    "text": " mundo",
+    "startMs": 22080,
+    "endMs": 22360,
+    "timestampMs": 22220,
+    "confidence": 0.999
+  },
+  {
+    "text": " há",
+    "startMs": 22360,
+    "endMs": 22660,
+    "timestampMs": 22510,
+    "confidence": 0.857
+  },
+  {
+    "text": " mais",
+    "startMs": 22660,
+    "endMs": 22920,
+    "timestampMs": 22790,
+    "confidence": 0.995
+  },
+  {
+    "text": " de",
+    "startMs": 22920,
+    "endMs": 23140,
+    "timestampMs": 23030,
+    "confidence": 0.999
+  },
+  {
+    "text": " 2",
+    "startMs": 23140,
+    "endMs": 23540,
+    "timestampMs": 23340,
+    "confidence": 0.635
+  },
+  {
+    "text": " .000",
+    "startMs": 23540,
+    "endMs": 23860,
+    "timestampMs": 23700,
+    "confidence": 0.686
+  },
+  {
+    "text": " anos.",
+    "startMs": 23860,
+    "endMs": 24320,
+    "timestampMs": 24090,
+    "confidence": 0.998
+  },
+  {
+    "text": " Mas",
+    "startMs": 24800,
+    "endMs": 25060,
+    "timestampMs": 24930,
+    "confidence": 0.983
+  },
+  {
+    "text": " a",
+    "startMs": 25060,
+    "endMs": 25180,
+    "timestampMs": 25120,
+    "confidence": 0.95
+  },
+  {
+    "text": " verdadeira",
+    "startMs": 25180,
+    "endMs": 25740,
+    "timestampMs": 25460,
+    "confidence": 0.999
+  },
+  {
+    "text": " vantagem",
+    "startMs": 25740,
+    "endMs": 26380,
+    "timestampMs": 26060,
+    "confidence": 0.994
+  },
+  {
+    "text": " vai",
+    "startMs": 26380,
+    "endMs": 26560,
+    "timestampMs": 26470,
+    "confidence": 0.99
+  },
+  {
+    "text": " muito",
+    "startMs": 26560,
+    "endMs": 27000,
+    "timestampMs": 26780,
+    "confidence": 0.998
+  },
+  {
+    "text": " além",
+    "startMs": 27000,
+    "endMs": 27300,
+    "timestampMs": 27150,
+    "confidence": 0.994
+  },
+  {
+    "text": " da",
+    "startMs": 27300,
+    "endMs": 27520,
+    "timestampMs": 27410,
+    "confidence": 0.989
+  },
+  {
+    "text": " rentabilidade",
+    "startMs": 27520,
+    "endMs": 28280,
+    "timestampMs": 27900,
+    "confidence": 0.997
+  },
+  {
+    "text": " em",
+    "startMs": 28280,
+    "endMs": 28460,
+    "timestampMs": 28370,
+    "confidence": 0.977
+  },
+  {
+    "text": " moeda",
+    "startMs": 28460,
+    "endMs": 28760,
+    "timestampMs": 28610,
+    "confidence": 0.989
+  },
+  {
+    "text": " forte.",
+    "startMs": 28760,
+    "endMs": 29180,
+    "timestampMs": 28970,
+    "confidence": 0.998
+  },
+  {
+    "text": " Ao",
+    "startMs": 29180,
+    "endMs": 29760,
+    "timestampMs": 29470,
+    "confidence": 0.046
+  },
+  {
+    "text": " internacionalizar",
+    "startMs": 29760,
+    "endMs": 30820,
+    "timestampMs": 30290,
+    "confidence": 0.955
+  },
+  {
+    "text": " seu",
+    "startMs": 30820,
+    "endMs": 30980,
+    "timestampMs": 30900,
+    "confidence": 0.978
+  },
+  {
+    "text": " capital",
+    "startMs": 30980,
+    "endMs": 31320,
+    "timestampMs": 31150,
+    "confidence": 0.991
+  },
+  {
+    "text": " de",
+    "startMs": 31320,
+    "endMs": 31600,
+    "timestampMs": 31460,
+    "confidence": 0.97
+  },
+  {
+    "text": " forma",
+    "startMs": 31600,
+    "endMs": 31840,
+    "timestampMs": 31720,
+    "confidence": 0.997
+  },
+  {
+    "text": " estruturada,",
+    "startMs": 31840,
+    "endMs": 32660,
+    "timestampMs": 32250,
+    "confidence": 0.998
+  },
+  {
+    "text": " você",
+    "startMs": 32860,
+    "endMs": 33120,
+    "timestampMs": 32990,
+    "confidence": 0.991
+  },
+  {
+    "text": " constrói",
+    "startMs": 33120,
+    "endMs": 33680,
+    "timestampMs": 33400,
+    "confidence": 0.978
+  },
+  {
+    "text": " uma",
+    "startMs": 33680,
+    "endMs": 33800,
+    "timestampMs": 33740,
+    "confidence": 0.997
+  },
+  {
+    "text": " blindagem",
+    "startMs": 33800,
+    "endMs": 34380,
+    "timestampMs": 34090,
+    "confidence": 0.97
+  },
+  {
+    "text": " patrimonial",
+    "startMs": 34380,
+    "endMs": 35060,
+    "timestampMs": 34720,
+    "confidence": 0.987
+  },
+  {
+    "text": " inteligente,",
+    "startMs": 35060,
+    "endMs": 36020,
+    "timestampMs": 35540,
+    "confidence": 0.995
+  },
+  {
+    "text": " protege",
+    "startMs": 36360,
+    "endMs": 36940,
+    "timestampMs": 36650,
+    "confidence": 0.946
+  },
+  {
+    "text": " seus",
+    "startMs": 36940,
+    "endMs": 37120,
+    "timestampMs": 37030,
+    "confidence": 0.996
+  },
+  {
+    "text": " recursos",
+    "startMs": 37120,
+    "endMs": 37600,
+    "timestampMs": 37360,
+    "confidence": 0.996
+  },
+  {
+    "text": " contra",
+    "startMs": 37600,
+    "endMs": 38000,
+    "timestampMs": 37800,
+    "confidence": 0.998
+  },
+  {
+    "text": " imprevistos",
+    "startMs": 38000,
+    "endMs": 38640,
+    "timestampMs": 38320,
+    "confidence": 0.984
+  },
+  {
+    "text": " jurídicos",
+    "startMs": 38640,
+    "endMs": 39300,
+    "timestampMs": 38970,
+    "confidence": 0.994
+  },
+  {
+    "text": " e",
+    "startMs": 39300,
+    "endMs": 39520,
+    "timestampMs": 39410,
+    "confidence": 0.997
+  },
+  {
+    "text": " empresariais",
+    "startMs": 39520,
+    "endMs": 40200,
+    "timestampMs": 39860,
+    "confidence": 0.823
+  },
+  {
+    "text": " locais,",
+    "startMs": 40200,
+    "endMs": 40820,
+    "timestampMs": 40510,
+    "confidence": 0.991
+  },
+  {
+    "text": " enquanto",
+    "startMs": 41020,
+    "endMs": 41300,
+    "timestampMs": 41160,
+    "confidence": 0.995
+  },
+  {
+    "text": " garante",
+    "startMs": 41300,
+    "endMs": 41840,
+    "timestampMs": 41570,
+    "confidence": 0.974
+  },
+  {
+    "text": " um",
+    "startMs": 41840,
+    "endMs": 41960,
+    "timestampMs": 41900,
+    "confidence": 0.98
+  },
+  {
+    "text": " planejamento",
+    "startMs": 41960,
+    "endMs": 42540,
+    "timestampMs": 42250,
+    "confidence": 0.997
+  },
+  {
+    "text": " sucessório",
+    "startMs": 42540,
+    "endMs": 43240,
+    "timestampMs": 42890,
+    "confidence": 0.971
+  },
+  {
+    "text": " mais",
+    "startMs": 43240,
+    "endMs": 43540,
+    "timestampMs": 43390,
+    "confidence": 0.999
+  },
+  {
+    "text": " ágil",
+    "startMs": 43540,
+    "endMs": 44000,
+    "timestampMs": 43770,
+    "confidence": 0.975
+  },
+  {
+    "text": " e",
+    "startMs": 44000,
+    "endMs": 44220,
+    "timestampMs": 44110,
+    "confidence": 0.997
+  },
+  {
+    "text": " seguro",
+    "startMs": 44220,
+    "endMs": 44640,
+    "timestampMs": 44430,
+    "confidence": 0.998
+  },
+  {
+    "text": " para",
+    "startMs": 44640,
+    "endMs": 44900,
+    "timestampMs": 44770,
+    "confidence": 0.989
+  },
+  {
+    "text": " a",
+    "startMs": 44900,
+    "endMs": 45020,
+    "timestampMs": 44960,
+    "confidence": 0.542
+  },
+  {
+    "text": " sua",
+    "startMs": 45020,
+    "endMs": 45100,
+    "timestampMs": 45060,
+    "confidence": 0.988
+  },
+  {
+    "text": " família.",
+    "startMs": 45100,
+    "endMs": 45520,
+    "timestampMs": 45310,
+    "confidence": 0.999
+  },
+  {
+    "text": " Aí",
+    "startMs": 45980,
+    "endMs": 46240,
+    "timestampMs": 46110,
+    "confidence": 0.96
+  },
+  {
+    "text": " você",
+    "startMs": 46240,
+    "endMs": 46480,
+    "timestampMs": 46360,
+    "confidence": 0.846
+  },
+  {
+    "text": " se",
+    "startMs": 46480,
+    "endMs": 46640,
+    "timestampMs": 46560,
+    "confidence": 0.998
+  },
+  {
+    "text": " pergunta,",
+    "startMs": 46640,
+    "endMs": 47040,
+    "timestampMs": 46840,
+    "confidence": 0.995
+  },
+  {
+    "text": " qual",
+    "startMs": 47520,
+    "endMs": 47680,
+    "timestampMs": 47600,
+    "confidence": 0.681
+  },
+  {
+    "text": " é",
+    "startMs": 47680,
+    "endMs": 47860,
+    "timestampMs": 47770,
+    "confidence": 0.996
+  },
+  {
+    "text": " a",
+    "startMs": 47860,
+    "endMs": 47980,
+    "timestampMs": 47920,
+    "confidence": 0.997
+  },
+  {
+    "text": " garantia?",
+    "startMs": 47980,
+    "endMs": 48420,
+    "timestampMs": 48200,
+    "confidence": 0.996
+  },
+  {
+    "text": " A",
+    "startMs": 48920,
+    "endMs": 49020,
+    "timestampMs": 48970,
+    "confidence": 0.859
+  },
+  {
+    "text": " própria",
+    "startMs": 49020,
+    "endMs": 49480,
+    "timestampMs": 49250,
+    "confidence": 0.998
+  },
+  {
+    "text": " mercadoria.",
+    "startMs": 49480,
+    "endMs": 50420,
+    "timestampMs": 49950,
+    "confidence": 0.99
+  },
+  {
+    "text": " Ao",
+    "startMs": 50760,
+    "endMs": 50940,
+    "timestampMs": 50850,
+    "confidence": 0.999
+  },
+  {
+    "text": " aportar,",
+    "startMs": 50940,
+    "endMs": 51420,
+    "timestampMs": 51180,
+    "confidence": 0.974
+  },
+  {
+    "text": " você",
+    "startMs": 51640,
+    "endMs": 51860,
+    "timestampMs": 51750,
+    "confidence": 0.999
+  },
+  {
+    "text": " passa",
+    "startMs": 51860,
+    "endMs": 52040,
+    "timestampMs": 51950,
+    "confidence": 0.998
+  },
+  {
+    "text": " a",
+    "startMs": 52040,
+    "endMs": 52260,
+    "timestampMs": 52150,
+    "confidence": 0.991
+  },
+  {
+    "text": " ter",
+    "startMs": 52260,
+    "endMs": 52360,
+    "timestampMs": 52310,
+    "confidence": 0.999
+  },
+  {
+    "text": " participação",
+    "startMs": 52360,
+    "endMs": 53080,
+    "timestampMs": 52720,
+    "confidence": 0.998
+  },
+  {
+    "text": " direta",
+    "startMs": 53080,
+    "endMs": 53720,
+    "timestampMs": 53400,
+    "confidence": 0.986
+  },
+  {
+    "text": " em",
+    "startMs": 53720,
+    "endMs": 53880,
+    "timestampMs": 53800,
+    "confidence": 0.936
+  },
+  {
+    "text": " um",
+    "startMs": 53880,
+    "endMs": 54020,
+    "timestampMs": 53950,
+    "confidence": 0.998
+  },
+  {
+    "text": " embarque",
+    "startMs": 54020,
+    "endMs": 54500,
+    "timestampMs": 54260,
+    "confidence": 0.986
+  },
+  {
+    "text": " com",
+    "startMs": 54500,
+    "endMs": 54700,
+    "timestampMs": 54600,
+    "confidence": 0.84
+  },
+  {
+    "text": " seguro",
+    "startMs": 54700,
+    "endMs": 55120,
+    "timestampMs": 54910,
+    "confidence": 0.959
+  },
+  {
+    "text": " e",
+    "startMs": 55120,
+    "endMs": 55520,
+    "timestampMs": 55320,
+    "confidence": 0.973
+  },
+  {
+    "text": " com",
+    "startMs": 55520,
+    "endMs": 55660,
+    "timestampMs": 55590,
+    "confidence": 0.992
+  },
+  {
+    "text": " comprador",
+    "startMs": 55660,
+    "endMs": 56240,
+    "timestampMs": 55950,
+    "confidence": 0.831
+  },
+  {
+    "text": " já",
+    "startMs": 56240,
+    "endMs": 56620,
+    "timestampMs": 56430,
+    "confidence": 0.997
+  },
+  {
+    "text": " definido.",
+    "startMs": 56620,
+    "endMs": 57240,
+    "timestampMs": 56930,
+    "confidence": 0.998
+  },
+  {
+    "text": " É",
+    "startMs": 57240,
+    "endMs": 57640,
+    "timestampMs": 57440,
+    "confidence": 0.48
+  },
+  {
+    "text": " o",
+    "startMs": 57640,
+    "endMs": 57740,
+    "timestampMs": 57690,
+    "confidence": 0.984
+  },
+  {
+    "text": " seu",
+    "startMs": 57740,
+    "endMs": 58020,
+    "timestampMs": 57880,
+    "confidence": 0.998
+  },
+  {
+    "text": " dinheiro",
+    "startMs": 58020,
+    "endMs": 58500,
+    "timestampMs": 58260,
+    "confidence": 0.997
+  },
+  {
+    "text": " trabalhando",
+    "startMs": 58500,
+    "endMs": 59180,
+    "timestampMs": 58840,
+    "confidence": 0.982
+  },
+  {
+    "text": " na",
+    "startMs": 59180,
+    "endMs": 59340,
+    "timestampMs": 59260,
+    "confidence": 0.998
+  },
+  {
+    "text": " economia",
+    "startMs": 59340,
+    "endMs": 59900,
+    "timestampMs": 59620,
+    "confidence": 0.993
+  },
+  {
+    "text": " real,",
+    "startMs": 59900,
+    "endMs": 60300,
+    "timestampMs": 60100,
+    "confidence": 0.988
+  },
+  {
+    "text": " com",
+    "startMs": 60660,
+    "endMs": 60820,
+    "timestampMs": 60740,
+    "confidence": 0.996
+  },
+  {
+    "text": " segurança",
+    "startMs": 60820,
+    "endMs": 61260,
+    "timestampMs": 61040,
+    "confidence": 0.97
+  },
+  {
+    "text": " jurídica",
+    "startMs": 61260,
+    "endMs": 61980,
+    "timestampMs": 61620,
+    "confidence": 0.996
+  },
+  {
+    "text": " internacional.",
+    "startMs": 61980,
+    "endMs": 62580,
+    "timestampMs": 62280,
+    "confidence": 0.938
+  },
+  {
+    "text": " Pare",
+    "startMs": 63400,
+    "endMs": 63720,
+    "timestampMs": 63560,
+    "confidence": 0.674
+  },
+  {
+    "text": " de",
+    "startMs": 63720,
+    "endMs": 63920,
+    "timestampMs": 63820,
+    "confidence": 0.998
+  },
+  {
+    "text": " deixar",
+    "startMs": 63920,
+    "endMs": 64340,
+    "timestampMs": 64130,
+    "confidence": 0.992
+  },
+  {
+    "text": " seu",
+    "startMs": 64340,
+    "endMs": 64540,
+    "timestampMs": 64440,
+    "confidence": 0.987
+  },
+  {
+    "text": " patrimônio",
+    "startMs": 64540,
+    "endMs": 65080,
+    "timestampMs": 64810,
+    "confidence": 0.997
+  },
+  {
+    "text": " vulnerável.",
+    "startMs": 65080,
+    "endMs": 65760,
+    "timestampMs": 65420,
+    "confidence": 0.994
+  },
+  {
+    "text": " Clique",
+    "startMs": 66100,
+    "endMs": 66400,
+    "timestampMs": 66250,
+    "confidence": 0.783
+  },
+  {
+    "text": " em",
+    "startMs": 66400,
+    "endMs": 66540,
+    "timestampMs": 66470,
+    "confidence": 0.994
+  },
+  {
+    "text": " Saiba",
+    "startMs": 66540,
+    "endMs": 66920,
+    "timestampMs": 66730,
+    "confidence": 0.873
+  },
+  {
+    "text": " Mais",
+    "startMs": 66920,
+    "endMs": 67180,
+    "timestampMs": 67050,
+    "confidence": 0.793
+  },
+  {
+    "text": " e",
+    "startMs": 67180,
+    "endMs": 67580,
+    "timestampMs": 67380,
+    "confidence": 0.938
+  },
+  {
+    "text": " conheça",
+    "startMs": 67580,
+    "endMs": 68040,
+    "timestampMs": 67810,
+    "confidence": 0.99
+  },
+  {
+    "text": " as",
+    "startMs": 68040,
+    "endMs": 68140,
+    "timestampMs": 68090,
+    "confidence": 0.993
+  },
+  {
+    "text": " operações",
+    "startMs": 68140,
+    "endMs": 68680,
+    "timestampMs": 68410,
+    "confidence": 0.997
+  },
+  {
+    "text": " na",
+    "startMs": 68680,
+    "endMs": 68880,
+    "timestampMs": 68780,
+    "confidence": 0.966
+  },
+  {
+    "text": " Meridian",
+    "startMs": 68880,
+    "endMs": 69300,
+    "timestampMs": 69090,
+    "confidence": 0.876
+  },
+  {
+    "text": " Blue",
+    "startMs": 69300,
+    "endMs": 69580,
+    "timestampMs": 69440,
+    "confidence": 0.936
+  },
+  {
+    "text": " e",
+    "startMs": 69580,
+    "endMs": 69940,
+    "timestampMs": 69760,
+    "confidence": 0.764
+  },
+  {
+    "text": " garanta",
+    "startMs": 69940,
+    "endMs": 70380,
+    "timestampMs": 70160,
+    "confidence": 0.995
+  },
+  {
+    "text": " sua",
+    "startMs": 70380,
+    "endMs": 70580,
+    "timestampMs": 70480,
+    "confidence": 0.7
+  },
+  {
+    "text": " vaga",
+    "startMs": 70580,
+    "endMs": 70980,
+    "timestampMs": 70780,
+    "confidence": 0.986
+  },
+  {
+    "text": " no",
+    "startMs": 70980,
+    "endMs": 71120,
+    "timestampMs": 71050,
+    "confidence": 0.995
+  },
+  {
+    "text": " próximo",
+    "startMs": 71120,
+    "endMs": 71540,
+    "timestampMs": 71330,
+    "confidence": 1.0
+  },
+  {
+    "text": " embarque.",
+    "startMs": 71540,
+    "endMs": 72060,
+    "timestampMs": 71800,
+    "confidence": 0.987
+  }
+]

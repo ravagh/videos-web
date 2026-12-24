@@ -1,0 +1,5 @@
+build/_*.wav
+build/__pycache__/
+output/*_previa_*
+output/*_remotion_*
+props.json

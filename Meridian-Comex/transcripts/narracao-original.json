@@ -1,0 +1,1108 @@
+{
+  "language": "pt",
+  "source": "/home/user/videos-web/Meridian-Comex/media/narracao-original.mp3",
+  "duration": 72.281,
+  "model": "small",
+  "device": "cpu",
+  "text": "Deixar todo o seu patrimônio exposto ao mesmo país e a mesma moeda é um risco que você não precisa mais correr. Na Meridian Blue, você investe em dólar através de cotas de operações reais e consolidadas de comércio exterior, como um embarque de óleo de soja saindo do Brasil e indo direto para Miami, participando dos lucros de um mercado que movimenta o mundo há mais de 2 .000 anos. Mas a verdadeira vantagem vai muito além da rentabilidade em moeda forte. Ao internacionalizar seu capital de forma estruturada, você constrói uma blindagem patrimonial inteligente, protege seus recursos contra imprevistos jurídicos e empresariais locais, enquanto garante um planejamento sucessório mais ágil e seguro para a sua família. Aí você se pergunta, qual é a garantia? A própria mercadoria. Ao aportar, você passa a ter participação direta em um embarque com seguro e com comprador já definido. É o seu dinheiro trabalhando na economia real, com segurança jurídica internacional. Pare de deixar seu patrimônio vulnerável. Clique em Saiba Mais e conheça as operações na Meridian Blue e garanta sua vaga no próximo embarque.",
+  "words": [
+    {
+      "word": "Deixar",
+      "start": 0.0,
+      "end": 0.46,
+      "probability": 0.802
+    },
+    {
+      "word": "todo",
+      "start": 0.46,
+      "end": 0.84,
+      "probability": 0.942
+    },
+    {
+      "word": "o",
+      "start": 0.84,
+      "end": 1.02,
+      "probability": 0.768
+    },
+    {
+      "word": "seu",
+      "start": 1.02,
+      "end": 1.1,
+      "probability": 0.983
+    },
+    {
+      "word": "patrimônio",
+      "start": 1.1,
+      "end": 1.66,
+      "probability": 0.996
+    },
+    {
+      "word": "exposto",
+      "start": 1.66,
+      "end": 2.04,
+      "probability": 0.993
+    },
+    {
+      "word": "ao",
+      "start": 2.04,
+      "end": 2.24,
+      "probability": 0.998
+    },
+    {
+      "word": "mesmo",
+      "start": 2.24,
+      "end": 2.58,
+      "probability": 0.998
+    },
+    {
+      "word": "país",
+      "start": 2.58,
+      "end": 3.02,
+      "probability": 0.995
+    },
+    {
+      "word": "e",
+      "start": 3.02,
+      "end": 3.34,
+      "probability": 0.836
+    },
+    {
+      "word": "a",
+      "start": 3.34,
+      "end": 3.46,
+      "probability": 0.793
+    },
+    {
+      "word": "mesma",
+      "start": 3.46,
+      "end": 3.8,
+      "probability": 0.986
+    },
+    {
+      "word": "moeda",
+      "start": 3.8,
+      "end": 4.26,
+      "probability": 0.995
+    },
+    {
+      "word": "é",
+      "start": 4.26,
+      "end": 4.66,
+      "probability": 0.915
+    },
+    {
+      "word": "um",
+      "start": 4.66,
+      "end": 4.82,
+      "probability": 0.995
+    },
+    {
+      "word": "risco",
+      "start": 4.82,
+      "end": 5.08,
+      "probability": 0.998
+    },
+    {
+      "word": "que",
+      "start": 5.08,
+      "end": 5.24,
+      "probability": 0.995
+    },
+    {
+      "word": "você",
+      "start": 5.24,
+      "end": 5.5,
+      "probability": 0.992
+    },
+    {
+      "word": "não",
+      "start": 5.5,
+      "end": 5.84,
+      "probability": 0.996
+    },
+    {
+      "word": "precisa",
+      "start": 5.84,
+      "end": 6.36,
+      "probability": 0.998
+    },
+    {
+      "word": "mais",
+      "start": 6.36,
+      "end": 6.6,
+      "probability": 0.997
+    },
+    {
+      "word": "correr.",
+      "start": 6.6,
+      "end": 6.86,
+      "probability": 0.998
+    },
+    {
+      "word": "Na",
+      "start": 7.32,
+      "end": 7.56,
+      "probability": 0.984
+    },
+    {
+      "word": "Meridian",
+      "start": 7.56,
+      "end": 7.86,
+      "probability": 0.942
+    },
+    {
+      "word": "Blue,",
+      "start": 7.86,
+      "end": 8.22,
+      "probability": 0.881
+    },
+    {
+      "word": "você",
+      "start": 8.5,
+      "end": 8.64,
+      "probability": 0.991
+    },
+    {
+      "word": "investe",
+      "start": 8.64,
+      "end": 9.14,
+      "probability": 0.992
+    },
+    {
+      "word": "em",
+      "start": 9.14,
+      "end": 9.24,
+      "probability": 0.994
+    },
+    {
+      "word": "dólar",
+      "start": 9.24,
+      "end": 9.74,
+      "probability": 0.997
+    },
+    {
+      "word": "através",
+      "start": 9.74,
+      "end": 10.02,
+      "probability": 0.955
+    },
+    {
+      "word": "de",
+      "start": 10.02,
+      "end": 10.3,
+      "probability": 0.998
+    },
+    {
+      "word": "cotas",
+      "start": 10.3,
+      "end": 10.72,
+      "probability": 0.992
+    },
+    {
+      "word": "de",
+      "start": 10.72,
+      "end": 10.84,
+      "probability": 0.993
+    },
+    {
+      "word": "operações",
+      "start": 10.84,
+      "end": 11.26,
+      "probability": 0.997
+    },
+    {
+      "word": "reais",
+      "start": 11.26,
+      "end": 11.68,
+      "probability": 0.998
+    },
+    {
+      "word": "e",
+      "start": 11.68,
+      "end": 12.04,
+      "probability": 0.991
+    },
+    {
+      "word": "consolidadas",
+      "start": 12.04,
+      "end": 12.94,
+      "probability": 0.929
+    },
+    {
+      "word": "de",
+      "start": 12.94,
+      "end": 13.16,
+      "probability": 0.995
+    },
+    {
+      "word": "comércio",
+      "start": 13.16,
+      "end": 13.62,
+      "probability": 0.955
+    },
+    {
+      "word": "exterior,",
+      "start": 13.62,
+      "end": 14.02,
+      "probability": 0.992
+    },
+    {
+      "word": "como",
+      "start": 14.34,
+      "end": 14.64,
+      "probability": 0.995
+    },
+    {
+      "word": "um",
+      "start": 14.64,
+      "end": 14.82,
+      "probability": 0.913
+    },
+    {
+      "word": "embarque",
+      "start": 14.82,
+      "end": 15.3,
+      "probability": 0.991
+    },
+    {
+      "word": "de",
+      "start": 15.3,
+      "end": 15.48,
+      "probability": 0.999
+    },
+    {
+      "word": "óleo",
+      "start": 15.48,
+      "end": 15.66,
+      "probability": 0.977
+    },
+    {
+      "word": "de",
+      "start": 15.66,
+      "end": 15.82,
+      "probability": 0.988
+    },
+    {
+      "word": "soja",
+      "start": 15.82,
+      "end": 16.28,
+      "probability": 0.966
+    },
+    {
+      "word": "saindo",
+      "start": 16.28,
+      "end": 16.64,
+      "probability": 0.97
+    },
+    {
+      "word": "do",
+      "start": 16.64,
+      "end": 16.8,
+      "probability": 0.992
+    },
+    {
+      "word": "Brasil",
+      "start": 16.8,
+      "end": 17.12,
+      "probability": 0.994
+    },
+    {
+      "word": "e",
+      "start": 17.12,
+      "end": 17.5,
+      "probability": 0.969
+    },
+    {
+      "word": "indo",
+      "start": 17.5,
+      "end": 17.7,
+      "probability": 1.0
+    },
+    {
+      "word": "direto",
+      "start": 17.7,
+      "end": 18.24,
+      "probability": 0.994
+    },
+    {
+      "word": "para",
+      "start": 18.24,
+      "end": 18.44,
+      "probability": 0.98
+    },
+    {
+      "word": "Miami,",
+      "start": 18.44,
+      "end": 18.86,
+      "probability": 0.955
+    },
+    {
+      "word": "participando",
+      "start": 19.22,
+      "end": 19.9,
+      "probability": 0.995
+    },
+    {
+      "word": "dos",
+      "start": 19.9,
+      "end": 20.12,
+      "probability": 0.979
+    },
+    {
+      "word": "lucros",
+      "start": 20.12,
+      "end": 20.5,
+      "probability": 0.995
+    },
+    {
+      "word": "de",
+      "start": 20.5,
+      "end": 20.68,
+      "probability": 0.998
+    },
+    {
+      "word": "um",
+      "start": 20.68,
+      "end": 20.78,
+      "probability": 0.997
+    },
+    {
+      "word": "mercado",
+      "start": 20.78,
+      "end": 21.14,
+      "probability": 0.999
+    },
+    {
+      "word": "que",
+      "start": 21.14,
+      "end": 21.4,
+      "probability": 0.992
+    },
+    {
+      "word": "movimenta",
+      "start": 21.4,
+      "end": 22.04,
+      "probability": 0.851
+    },
+    {
+      "word": "o",
+      "start": 22.04,
+      "end": 22.08,
+      "probability": 0.998
+    },
+    {
+      "word": "mundo",
+      "start": 22.08,
+      "end": 22.36,
+      "probability": 0.999
+    },
+    {
+      "word": "há",
+      "start": 22.36,
+      "end": 22.66,
+      "probability": 0.857
+    },
+    {
+      "word": "mais",
+      "start": 22.66,
+      "end": 22.92,
+      "probability": 0.995
+    },
+    {
+      "word": "de",
+      "start": 22.92,
+      "end": 23.14,
+      "probability": 0.999
+    },
+    {
+      "word": "2",
+      "start": 23.14,
+      "end": 23.54,
+      "probability": 0.635
+    },
+    {
+      "word": ".000",
+      "start": 23.54,
+      "end": 23.86,
+      "probability": 0.686
+    },
+    {
+      "word": "anos.",
+      "start": 23.86,
+      "end": 24.32,
+      "probability": 0.998
+    },
+    {
+      "word": "Mas",
+      "start": 24.8,
+      "end": 25.06,
+      "probability": 0.983
+    },
+    {
+      "word": "a",
+      "start": 25.06,
+      "end": 25.18,
+      "probability": 0.95
+    },
+    {
+      "word": "verdadeira",
+      "start": 25.18,
+      "end": 25.74,
+      "probability": 0.999
+    },
+    {
+      "word": "vantagem",
+      "start": 25.74,
+      "end": 26.38,
+      "probability": 0.994
+    },
+    {
+      "word": "vai",
+      "start": 26.38,
+      "end": 26.56,
+      "probability": 0.99
+    },
+    {
+      "word": "muito",
+      "start": 26.56,
+      "end": 27.0,
+      "probability": 0.998
+    },
+    {
+      "word": "além",
+      "start": 27.0,
+      "end": 27.3,
+      "probability": 0.994
+    },
+    {
+      "word": "da",
+      "start": 27.3,
+      "end": 27.52,
+      "probability": 0.989
+    },
+    {
+      "word": "rentabilidade",
+      "start": 27.52,
+      "end": 28.28,
+      "probability": 0.997
+    },
+    {
+      "word": "em",
+      "start": 28.28,
+      "end": 28.46,
+      "probability": 0.977
+    },
+    {
+      "word": "moeda",
+      "start": 28.46,
+      "end": 28.76,
+      "probability": 0.989
+    },
+    {
+      "word": "forte.",
+      "start": 28.76,
+      "end": 29.18,
+      "probability": 0.998
+    },
+    {
+      "word": "Ao",
+      "start": 29.18,
+      "end": 29.76,
+      "probability": 0.046
+    },
+    {
+      "word": "internacionalizar",
+      "start": 29.76,
+      "end": 30.82,
+      "probability": 0.955
+    },
+    {
+      "word": "seu",
+      "start": 30.82,
+      "end": 30.98,
+      "probability": 0.978
+    },
+    {
+      "word": "capital",
+      "start": 30.98,
+      "end": 31.32,
+      "probability": 0.991
+    },
+    {
+      "word": "de",
+      "start": 31.32,
+      "end": 31.6,
+      "probability": 0.97
+    },
+    {
+      "word": "forma",
+      "start": 31.6,
+      "end": 31.84,
+      "probability": 0.997
+    },
+    {
+      "word": "estruturada,",
+      "start": 31.84,
+      "end": 32.66,
+      "probability": 0.998
+    },
+    {
+      "word": "você",
+      "start": 32.86,
+      "end": 33.12,
+      "probability": 0.991
+    },
+    {
+      "word": "constrói",
+      "start": 33.12,
+      "end": 33.68,
+      "probability": 0.978
+    },
+    {
+      "word": "uma",
+      "start": 33.68,
+      "end": 33.8,
+      "probability": 0.997
+    },
+    {
+      "word": "blindagem",
+      "start": 33.8,
+      "end": 34.38,
+      "probability": 0.97
+    },
+    {
+      "word": "patrimonial",
+      "start": 34.38,
+      "end": 35.06,
+      "probability": 0.987
+    },
+    {
+      "word": "inteligente,",
+      "start": 35.06,
+      "end": 36.02,
+      "probability": 0.995
+    },
+    {
+      "word": "protege",
+      "start": 36.36,
+      "end": 36.94,
+      "probability": 0.946
+    },
+    {
+      "word": "seus",
+      "start": 36.94,
+      "end": 37.12,
+      "probability": 0.996
+    },
+    {
+      "word": "recursos",
+      "start": 37.12,
+      "end": 37.6,
+      "probability": 0.996
+    },
+    {
+      "word": "contra",
+      "start": 37.6,
+      "end": 38.0,
+      "probability": 0.998
+    },
+    {
+      "word": "imprevistos",
+      "start": 38.0,
+      "end": 38.64,
+      "probability": 0.984
+    },
+    {
+      "word": "jurídicos",
+      "start": 38.64,
+      "end": 39.3,
+      "probability": 0.994
+    },
+    {
+      "word": "e",
+      "start": 39.3,
+      "end": 39.52,
+      "probability": 0.997
+    },
+    {
+      "word": "empresariais",
+      "start": 39.52,
+      "end": 40.2,
+      "probability": 0.823
+    },
+    {
+      "word": "locais,",
+      "start": 40.2,
+      "end": 40.82,
+      "probability": 0.991
+    },
+    {
+      "word": "enquanto",
+      "start": 41.02,
+      "end": 41.3,
+      "probability": 0.995
+    },
+    {
+      "word": "garante",
+      "start": 41.3,
+      "end": 41.84,
+      "probability": 0.974
+    },
+    {
+      "word": "um",
+      "start": 41.84,
+      "end": 41.96,
+      "probability": 0.98
+    },
+    {
+      "word": "planejamento",
+      "start": 41.96,
+      "end": 42.54,
+      "probability": 0.997
+    },
+    {
+      "word": "sucessório",
+      "start": 42.54,
+      "end": 43.24,
+      "probability": 0.971
+    },
+    {
+      "word": "mais",
+      "start": 43.24,
+      "end": 43.54,
+      "probability": 0.999
+    },
+    {
+      "word": "ágil",
+      "start": 43.54,
+      "end": 44.0,
+      "probability": 0.975
+    },
+    {
+      "word": "e",
+      "start": 44.0,
+      "end": 44.22,
+      "probability": 0.997
+    },
+    {
+      "word": "seguro",
+      "start": 44.22,
+      "end": 44.64,
+      "probability": 0.998
+    },
+    {
+      "word": "para",
+      "start": 44.64,
+      "end": 44.9,
+      "probability": 0.989
+    },
+    {
+      "word": "a",
+      "start": 44.9,
+      "end": 45.02,
+      "probability": 0.542
+    },
+    {
+      "word": "sua",
+      "start": 45.02,
+      "end": 45.1,
+      "probability": 0.988
+    },
+    {
+      "word": "família.",
+      "start": 45.1,
+      "end": 45.52,
+      "probability": 0.999
+    },
+    {
+      "word": "Aí",
+      "start": 45.98,
+      "end": 46.24,
+      "probability": 0.96
+    },
+    {
+      "word": "você",
+      "start": 46.24,
+      "end": 46.48,
+      "probability": 0.846
+    },
+    {
+      "word": "se",
+      "start": 46.48,
+      "end": 46.64,
+      "probability": 0.998
+    },
+    {
+      "word": "pergunta,",
+      "start": 46.64,
+      "end": 47.04,
+      "probability": 0.995
+    },
+    {
+      "word": "qual",
+      "start": 47.52,
+      "end": 47.68,
+      "probability": 0.681
+    },
+    {
+      "word": "é",
+      "start": 47.68,
+      "end": 47.86,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 47.86,
+      "end": 47.98,
+      "probability": 0.997
+    },
+    {
+      "word": "garantia?",
+      "start": 47.98,
+      "end": 48.42,
+      "probability": 0.996
+    },
+    {
+      "word": "A",
+      "start": 48.92,
+      "end": 49.02,
+      "probability": 0.859
+    },
+    {
+      "word": "própria",
+      "start": 49.02,
+      "end": 49.48,
+      "probability": 0.998
+    },
+    {
+      "word": "mercadoria.",
+      "start": 49.48,
+      "end": 50.42,
+      "probability": 0.99
+    },
+    {
+      "word": "Ao",
+      "start": 50.76,
+      "end": 50.94,
+      "probability": 0.999
+    },
+    {
+      "word": "aportar,",
+      "start": 50.94,
+      "end": 51.42,
+      "probability": 0.974
+    },
+    {
+      "word": "você",
+      "start": 51.64,
+      "end": 51.86,
+      "probability": 0.999
+    },
+    {
+      "word": "passa",
+      "start": 51.86,
+      "end": 52.04,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 52.04,
+      "end": 52.26,
+      "probability": 0.991
+    },
+    {
+      "word": "ter",
+      "start": 52.26,
+      "end": 52.36,
+      "probability": 0.999
+    },
+    {
+      "word": "participação",
+      "start": 52.36,
+      "end": 53.08,
+      "probability": 0.998
+    },
+    {
+      "word": "direta",
+      "start": 53.08,
+      "end": 53.72,
+      "probability": 0.986
+    },
+    {
+      "word": "em",
+      "start": 53.72,
+      "end": 53.88,
+      "probability": 0.936
+    },
+    {
+      "word": "um",
+      "start": 53.88,
+      "end": 54.02,
+      "probability": 0.998
+    },
+    {
+      "word": "embarque",
+      "start": 54.02,
+      "end": 54.5,
+      "probability": 0.986
+    },
+    {
+      "word": "com",
+      "start": 54.5,
+      "end": 54.7,
+      "probability": 0.84
+    },
+    {
+      "word": "seguro",
+      "start": 54.7,
+      "end": 55.12,
+      "probability": 0.959
+    },
+    {
+      "word": "e",
+      "start": 55.12,
+      "end": 55.52,
+      "probability": 0.973
+    },
+    {
+      "word": "com",
+      "start": 55.52,
+      "end": 55.66,
+      "probability": 0.992
+    },
+    {
+      "word": "comprador",
+      "start": 55.66,
+      "end": 56.24,
+      "probability": 0.831
+    },
+    {
+      "word": "já",
+      "start": 56.24,
+      "end": 56.62,
+      "probability": 0.997
+    },
+    {
+      "word": "definido.",
+      "start": 56.62,
+      "end": 57.24,
+      "probability": 0.998
+    },
+    {
+      "word": "É",
+      "start": 57.24,
+      "end": 57.64,
+      "probability": 0.48
+    },
+    {
+      "word": "o",
+      "start": 57.64,
+      "end": 57.74,
+      "probability": 0.984
+    },
+    {
+      "word": "seu",
+      "start": 57.74,
+      "end": 58.02,
+      "probability": 0.998
+    },
+    {
+      "word": "dinheiro",
+      "start": 58.02,
+      "end": 58.5,
+      "probability": 0.997
+    },
+    {
+      "word": "trabalhando",
+      "start": 58.5,
+      "end": 59.18,
+      "probability": 0.982
+    },
+    {
+      "word": "na",
+      "start": 59.18,
+      "end": 59.34,
+      "probability": 0.998
+    },
+    {
+      "word": "economia",
+      "start": 59.34,
+      "end": 59.9,
+      "probability": 0.993
+    },
+    {
+      "word": "real,",
+      "start": 59.9,
+      "end": 60.3,
+      "probability": 0.988
+    },
+    {
+      "word": "com",
+      "start": 60.66,
+      "end": 60.82,
+      "probability": 0.996
+    },
+    {
+      "word": "segurança",
+      "start": 60.82,
+      "end": 61.26,
+      "probability": 0.97
+    },
+    {
+      "word": "jurídica",
+      "start": 61.26,
+      "end": 61.98,
+      "probability": 0.996
+    },
+    {
+      "word": "internacional.",
+      "start": 61.98,
+      "end": 62.58,
+      "probability": 0.938
+    },
+    {
+      "word": "Pare",
+      "start": 63.4,
+      "end": 63.72,
+      "probability": 0.674
+    },
+    {
+      "word": "de",
+      "start": 63.72,
+      "end": 63.92,
+      "probability": 0.998
+    },
+    {
+      "word": "deixar",
+      "start": 63.92,
+      "end": 64.34,
+      "probability": 0.992
+    },
+    {
+      "word": "seu",
+      "start": 64.34,
+      "end": 64.54,
+      "probability": 0.987
+    },
+    {
+      "word": "patrimônio",
+      "start": 64.54,
+      "end": 65.08,
+      "probability": 0.997
+    },
+    {
+      "word": "vulnerável.",
+      "start": 65.08,
+      "end": 65.76,
+      "probability": 0.994
+    },
+    {
+      "word": "Clique",
+      "start": 66.1,
+      "end": 66.4,
+      "probability": 0.783
+    },
+    {
+      "word": "em",
+      "start": 66.4,
+      "end": 66.54,
+      "probability": 0.994
+    },
+    {
+      "word": "Saiba",
+      "start": 66.54,
+      "end": 66.92,
+      "probability": 0.873
+    },
+    {
+      "word": "Mais",
+      "start": 66.92,
+      "end": 67.18,
+      "probability": 0.793
+    },
+    {
+      "word": "e",
+      "start": 67.18,
+      "end": 67.58,
+      "probability": 0.938
+    },
+    {
+      "word": "conheça",
+      "start": 67.58,
+      "end": 68.04,
+      "probability": 0.99
+    },
+    {
+      "word": "as",
+      "start": 68.04,
+      "end": 68.14,
+      "probability": 0.993
+    },
+    {
+      "word": "operações",
+      "start": 68.14,
+      "end": 68.68,
+      "probability": 0.997
+    },
+    {
+      "word": "na",
+      "start": 68.68,
+      "end": 68.88,
+      "probability": 0.966
+    },
+    {
+      "word": "Meridian",
+      "start": 68.88,
+      "end": 69.3,
+      "probability": 0.876
+    },
+    {
+      "word": "Blue",
+      "start": 69.3,
+      "end": 69.58,
+      "probability": 0.936
+    },
+    {
+      "word": "e",
+      "start": 69.58,
+      "end": 69.94,
+      "probability": 0.764
+    },
+    {
+      "word": "garanta",
+      "start": 69.94,
+      "end": 70.38,
+      "probability": 0.995
+    },
+    {
+      "word": "sua",
+      "start": 70.38,
+      "end": 70.58,
+      "probability": 0.7
+    },
+    {
+      "word": "vaga",
+      "start": 70.58,
+      "end": 70.98,
+      "probability": 0.986
+    },
+    {
+      "word": "no",
+      "start": 70.98,
+      "end": 71.12,
+      "probability": 0.995
+    },
+    {
+      "word": "próximo",
+      "start": 71.12,
+      "end": 71.54,
+      "probability": 1.0
+    },
+    {
+      "word": "embarque.",
+      "start": 71.54,
+      "end": 72.06,
+      "probability": 0.987
+    }
+  ]
+}
