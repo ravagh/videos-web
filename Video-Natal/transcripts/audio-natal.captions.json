@@ -1,0 +1,912 @@
+[
+  {
+    "text": "Neste",
+    "startMs": 0,
+    "endMs": 340,
+    "timestampMs": 170,
+    "confidence": 0.989
+  },
+  {
+    "text": " Natal,",
+    "startMs": 340,
+    "endMs": 820,
+    "timestampMs": 580,
+    "confidence": 0.991
+  },
+  {
+    "text": " nosso",
+    "startMs": 1240,
+    "endMs": 1400,
+    "timestampMs": 1320,
+    "confidence": 1.0
+  },
+  {
+    "text": " coração",
+    "startMs": 1400,
+    "endMs": 1800,
+    "timestampMs": 1600,
+    "confidence": 1.0
+  },
+  {
+    "text": " se",
+    "startMs": 1800,
+    "endMs": 2180,
+    "timestampMs": 1990,
+    "confidence": 1.0
+  },
+  {
+    "text": " enche",
+    "startMs": 2180,
+    "endMs": 2500,
+    "timestampMs": 2340,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 2500,
+    "endMs": 2640,
+    "timestampMs": 2570,
+    "confidence": 1.0
+  },
+  {
+    "text": " alegria",
+    "startMs": 2640,
+    "endMs": 3240,
+    "timestampMs": 2940,
+    "confidence": 1.0
+  },
+  {
+    "text": " e",
+    "startMs": 3240,
+    "endMs": 3380,
+    "timestampMs": 3310,
+    "confidence": 1.0
+  },
+  {
+    "text": " gratidão.",
+    "startMs": 3380,
+    "endMs": 4000,
+    "timestampMs": 3690,
+    "confidence": 1.0
+  },
+  {
+    "text": " Celebramos",
+    "startMs": 4740,
+    "endMs": 5260,
+    "timestampMs": 5000,
+    "confidence": 0.992
+  },
+  {
+    "text": " não",
+    "startMs": 5260,
+    "endMs": 5460,
+    "timestampMs": 5360,
+    "confidence": 1.0
+  },
+  {
+    "text": " apenas",
+    "startMs": 5460,
+    "endMs": 5840,
+    "timestampMs": 5650,
+    "confidence": 1.0
+  },
+  {
+    "text": " o",
+    "startMs": 5840,
+    "endMs": 6000,
+    "timestampMs": 5920,
+    "confidence": 1.0
+  },
+  {
+    "text": " fim",
+    "startMs": 6000,
+    "endMs": 6240,
+    "timestampMs": 6120,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 6240,
+    "endMs": 6400,
+    "timestampMs": 6320,
+    "confidence": 1.0
+  },
+  {
+    "text": " um",
+    "startMs": 6400,
+    "endMs": 6520,
+    "timestampMs": 6460,
+    "confidence": 1.0
+  },
+  {
+    "text": " ano,",
+    "startMs": 6520,
+    "endMs": 6800,
+    "timestampMs": 6660,
+    "confidence": 1.0
+  },
+  {
+    "text": " mas",
+    "startMs": 6960,
+    "endMs": 7320,
+    "timestampMs": 7140,
+    "confidence": 1.0
+  },
+  {
+    "text": " a",
+    "startMs": 7320,
+    "endMs": 7440,
+    "timestampMs": 7380,
+    "confidence": 1.0
+  },
+  {
+    "text": " beleza",
+    "startMs": 7440,
+    "endMs": 7980,
+    "timestampMs": 7710,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 7980,
+    "endMs": 8200,
+    "timestampMs": 8090,
+    "confidence": 1.0
+  },
+  {
+    "text": " estarmos",
+    "startMs": 8200,
+    "endMs": 8640,
+    "timestampMs": 8420,
+    "confidence": 1.0
+  },
+  {
+    "text": " juntos,",
+    "startMs": 8640,
+    "endMs": 9120,
+    "timestampMs": 8880,
+    "confidence": 1.0
+  },
+  {
+    "text": " compartilhando",
+    "startMs": 9420,
+    "endMs": 10220,
+    "timestampMs": 9820,
+    "confidence": 1.0
+  },
+  {
+    "text": " sonhos",
+    "startMs": 10220,
+    "endMs": 10840,
+    "timestampMs": 10530,
+    "confidence": 0.999
+  },
+  {
+    "text": " e",
+    "startMs": 10840,
+    "endMs": 11240,
+    "timestampMs": 11040,
+    "confidence": 1.0
+  },
+  {
+    "text": " dando",
+    "startMs": 11240,
+    "endMs": 11460,
+    "timestampMs": 11350,
+    "confidence": 1.0
+  },
+  {
+    "text": " início",
+    "startMs": 11460,
+    "endMs": 11920,
+    "timestampMs": 11690,
+    "confidence": 1.0
+  },
+  {
+    "text": " a",
+    "startMs": 11920,
+    "endMs": 12140,
+    "timestampMs": 12030,
+    "confidence": 1.0
+  },
+  {
+    "text": " novos",
+    "startMs": 12140,
+    "endMs": 12500,
+    "timestampMs": 12320,
+    "confidence": 1.0
+  },
+  {
+    "text": " ciclos.",
+    "startMs": 12500,
+    "endMs": 13020,
+    "timestampMs": 12760,
+    "confidence": 1.0
+  },
+  {
+    "text": " Cada",
+    "startMs": 13580,
+    "endMs": 14160,
+    "timestampMs": 13870,
+    "confidence": 1.0
+  },
+  {
+    "text": " passo",
+    "startMs": 14160,
+    "endMs": 14640,
+    "timestampMs": 14400,
+    "confidence": 1.0
+  },
+  {
+    "text": " que",
+    "startMs": 14640,
+    "endMs": 14820,
+    "timestampMs": 14730,
+    "confidence": 1.0
+  },
+  {
+    "text": " demos",
+    "startMs": 14820,
+    "endMs": 15080,
+    "timestampMs": 14950,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 15080,
+    "endMs": 15280,
+    "timestampMs": 15180,
+    "confidence": 0.823
+  },
+  {
+    "text": " pé",
+    "startMs": 15280,
+    "endMs": 15400,
+    "timestampMs": 15340,
+    "confidence": 0.998
+  },
+  {
+    "text": " aqui",
+    "startMs": 15400,
+    "endMs": 15700,
+    "timestampMs": 15550,
+    "confidence": 1.0
+  },
+  {
+    "text": " só",
+    "startMs": 15700,
+    "endMs": 16160,
+    "timestampMs": 15930,
+    "confidence": 0.98
+  },
+  {
+    "text": " teve",
+    "startMs": 16160,
+    "endMs": 16460,
+    "timestampMs": 16310,
+    "confidence": 1.0
+  },
+  {
+    "text": " sentido",
+    "startMs": 16460,
+    "endMs": 16980,
+    "timestampMs": 16720,
+    "confidence": 1.0
+  },
+  {
+    "text": " porque",
+    "startMs": 16980,
+    "endMs": 17480,
+    "timestampMs": 17230,
+    "confidence": 1.0
+  },
+  {
+    "text": " você",
+    "startMs": 17480,
+    "endMs": 17940,
+    "timestampMs": 17710,
+    "confidence": 1.0
+  },
+  {
+    "text": " fez",
+    "startMs": 17940,
+    "endMs": 18300,
+    "timestampMs": 18120,
+    "confidence": 1.0
+  },
+  {
+    "text": " parte",
+    "startMs": 18300,
+    "endMs": 18660,
+    "timestampMs": 18480,
+    "confidence": 1.0
+  },
+  {
+    "text": " dessa",
+    "startMs": 18660,
+    "endMs": 18900,
+    "timestampMs": 18780,
+    "confidence": 0.996
+  },
+  {
+    "text": " caminhada.",
+    "startMs": 18900,
+    "endMs": 19500,
+    "timestampMs": 19200,
+    "confidence": 1.0
+  },
+  {
+    "text": " Obrigado",
+    "startMs": 20120,
+    "endMs": 20840,
+    "timestampMs": 20480,
+    "confidence": 1.0
+  },
+  {
+    "text": " pela",
+    "startMs": 20840,
+    "endMs": 21040,
+    "timestampMs": 20940,
+    "confidence": 1.0
+  },
+  {
+    "text": " dedicação,",
+    "startMs": 21040,
+    "endMs": 21600,
+    "timestampMs": 21320,
+    "confidence": 0.913
+  },
+  {
+    "text": " pela",
+    "startMs": 22120,
+    "endMs": 22280,
+    "timestampMs": 22200,
+    "confidence": 1.0
+  },
+  {
+    "text": " confiança",
+    "startMs": 22280,
+    "endMs": 23040,
+    "timestampMs": 22660,
+    "confidence": 1.0
+  },
+  {
+    "text": " e",
+    "startMs": 23040,
+    "endMs": 23500,
+    "timestampMs": 23270,
+    "confidence": 0.998
+  },
+  {
+    "text": " por",
+    "startMs": 23500,
+    "endMs": 23660,
+    "timestampMs": 23580,
+    "confidence": 1.0
+  },
+  {
+    "text": " transformar",
+    "startMs": 23660,
+    "endMs": 24360,
+    "timestampMs": 24010,
+    "confidence": 1.0
+  },
+  {
+    "text": " o",
+    "startMs": 24360,
+    "endMs": 24480,
+    "timestampMs": 24420,
+    "confidence": 0.997
+  },
+  {
+    "text": " nosso",
+    "startMs": 24480,
+    "endMs": 24660,
+    "timestampMs": 24570,
+    "confidence": 1.0
+  },
+  {
+    "text": " dia",
+    "startMs": 24660,
+    "endMs": 24900,
+    "timestampMs": 24780,
+    "confidence": 1.0
+  },
+  {
+    "text": " a",
+    "startMs": 24900,
+    "endMs": 25100,
+    "timestampMs": 25000,
+    "confidence": 0.967
+  },
+  {
+    "text": " dia",
+    "startMs": 25100,
+    "endMs": 25340,
+    "timestampMs": 25220,
+    "confidence": 1.0
+  },
+  {
+    "text": " em",
+    "startMs": 25340,
+    "endMs": 25720,
+    "timestampMs": 25530,
+    "confidence": 1.0
+  },
+  {
+    "text": " algo",
+    "startMs": 25720,
+    "endMs": 25960,
+    "timestampMs": 25840,
+    "confidence": 1.0
+  },
+  {
+    "text": " tão",
+    "startMs": 25960,
+    "endMs": 26360,
+    "timestampMs": 26160,
+    "confidence": 1.0
+  },
+  {
+    "text": " especial.",
+    "startMs": 26360,
+    "endMs": 26860,
+    "timestampMs": 26610,
+    "confidence": 1.0
+  },
+  {
+    "text": " É",
+    "startMs": 26860,
+    "endMs": 27840,
+    "timestampMs": 27350,
+    "confidence": 0.973
+  },
+  {
+    "text": " uma",
+    "startMs": 27840,
+    "endMs": 27980,
+    "timestampMs": 27910,
+    "confidence": 1.0
+  },
+  {
+    "text": " alegria",
+    "startMs": 27980,
+    "endMs": 28360,
+    "timestampMs": 28170,
+    "confidence": 1.0
+  },
+  {
+    "text": " imensa",
+    "startMs": 28360,
+    "endMs": 28960,
+    "timestampMs": 28660,
+    "confidence": 1.0
+  },
+  {
+    "text": " construir",
+    "startMs": 28960,
+    "endMs": 29440,
+    "timestampMs": 29200,
+    "confidence": 0.999
+  },
+  {
+    "text": " um",
+    "startMs": 29440,
+    "endMs": 29620,
+    "timestampMs": 29530,
+    "confidence": 1.0
+  },
+  {
+    "text": " projeto",
+    "startMs": 29620,
+    "endMs": 30040,
+    "timestampMs": 29830,
+    "confidence": 1.0
+  },
+  {
+    "text": " cheio",
+    "startMs": 30040,
+    "endMs": 30560,
+    "timestampMs": 30300,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 30560,
+    "endMs": 30680,
+    "timestampMs": 30620,
+    "confidence": 1.0
+  },
+  {
+    "text": " propósito",
+    "startMs": 30680,
+    "endMs": 31400,
+    "timestampMs": 31040,
+    "confidence": 1.0
+  },
+  {
+    "text": " ao",
+    "startMs": 31400,
+    "endMs": 31900,
+    "timestampMs": 31650,
+    "confidence": 0.976
+  },
+  {
+    "text": " lado",
+    "startMs": 31900,
+    "endMs": 32060,
+    "timestampMs": 31980,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 32060,
+    "endMs": 32220,
+    "timestampMs": 32140,
+    "confidence": 1.0
+  },
+  {
+    "text": " pessoas",
+    "startMs": 32220,
+    "endMs": 32640,
+    "timestampMs": 32430,
+    "confidence": 1.0
+  },
+  {
+    "text": " tão",
+    "startMs": 32640,
+    "endMs": 33100,
+    "timestampMs": 32870,
+    "confidence": 1.0
+  },
+  {
+    "text": " incríveis.",
+    "startMs": 33100,
+    "endMs": 33740,
+    "timestampMs": 33420,
+    "confidence": 1.0
+  },
+  {
+    "text": " Que",
+    "startMs": 34060,
+    "endMs": 34740,
+    "timestampMs": 34400,
+    "confidence": 1.0
+  },
+  {
+    "text": " este",
+    "startMs": 34740,
+    "endMs": 34980,
+    "timestampMs": 34860,
+    "confidence": 1.0
+  },
+  {
+    "text": " Natal",
+    "startMs": 34980,
+    "endMs": 35480,
+    "timestampMs": 35230,
+    "confidence": 0.998
+  },
+  {
+    "text": " ilumine",
+    "startMs": 35480,
+    "endMs": 36260,
+    "timestampMs": 35870,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 36260,
+    "endMs": 36380,
+    "timestampMs": 36320,
+    "confidence": 1.0
+  },
+  {
+    "text": " sua",
+    "startMs": 36380,
+    "endMs": 36480,
+    "timestampMs": 36430,
+    "confidence": 1.0
+  },
+  {
+    "text": " casa",
+    "startMs": 36480,
+    "endMs": 36920,
+    "timestampMs": 36700,
+    "confidence": 1.0
+  },
+  {
+    "text": " e",
+    "startMs": 36920,
+    "endMs": 37360,
+    "timestampMs": 37140,
+    "confidence": 1.0
+  },
+  {
+    "text": " traga",
+    "startMs": 37360,
+    "endMs": 37620,
+    "timestampMs": 37490,
+    "confidence": 1.0
+  },
+  {
+    "text": " momentos",
+    "startMs": 37620,
+    "endMs": 38060,
+    "timestampMs": 37840,
+    "confidence": 1.0
+  },
+  {
+    "text": " inesquecíveis",
+    "startMs": 38060,
+    "endMs": 39200,
+    "timestampMs": 38630,
+    "confidence": 1.0
+  },
+  {
+    "text": " com",
+    "startMs": 39200,
+    "endMs": 39400,
+    "timestampMs": 39300,
+    "confidence": 1.0
+  },
+  {
+    "text": " quem",
+    "startMs": 39400,
+    "endMs": 39560,
+    "timestampMs": 39480,
+    "confidence": 1.0
+  },
+  {
+    "text": " você",
+    "startMs": 39560,
+    "endMs": 39840,
+    "timestampMs": 39700,
+    "confidence": 1.0
+  },
+  {
+    "text": " ama.",
+    "startMs": 39840,
+    "endMs": 40160,
+    "timestampMs": 40000,
+    "confidence": 1.0
+  },
+  {
+    "text": " E",
+    "startMs": 40360,
+    "endMs": 40920,
+    "timestampMs": 40640,
+    "confidence": 1.0
+  },
+  {
+    "text": " que",
+    "startMs": 40920,
+    "endMs": 41020,
+    "timestampMs": 40970,
+    "confidence": 1.0
+  },
+  {
+    "text": " o",
+    "startMs": 41020,
+    "endMs": 41120,
+    "timestampMs": 41070,
+    "confidence": 1.0
+  },
+  {
+    "text": " novo",
+    "startMs": 41120,
+    "endMs": 41400,
+    "timestampMs": 41260,
+    "confidence": 0.976
+  },
+  {
+    "text": " ano",
+    "startMs": 41400,
+    "endMs": 41740,
+    "timestampMs": 41570,
+    "confidence": 1.0
+  },
+  {
+    "text": " venha",
+    "startMs": 41740,
+    "endMs": 42260,
+    "timestampMs": 42000,
+    "confidence": 1.0
+  },
+  {
+    "text": " repleto",
+    "startMs": 42260,
+    "endMs": 42860,
+    "timestampMs": 42560,
+    "confidence": 1.0
+  },
+  {
+    "text": " de",
+    "startMs": 42860,
+    "endMs": 43000,
+    "timestampMs": 42930,
+    "confidence": 1.0
+  },
+  {
+    "text": " oportunidades,",
+    "startMs": 43000,
+    "endMs": 43880,
+    "timestampMs": 43440,
+    "confidence": 1.0
+  },
+  {
+    "text": " conquistas",
+    "startMs": 44160,
+    "endMs": 44840,
+    "timestampMs": 44500,
+    "confidence": 1.0
+  },
+  {
+    "text": " e",
+    "startMs": 44840,
+    "endMs": 45400,
+    "timestampMs": 45120,
+    "confidence": 1.0
+  },
+  {
+    "text": " muitos",
+    "startMs": 45400,
+    "endMs": 45900,
+    "timestampMs": 45650,
+    "confidence": 1.0
+  },
+  {
+    "text": " motivos",
+    "startMs": 45900,
+    "endMs": 46520,
+    "timestampMs": 46210,
+    "confidence": 1.0
+  },
+  {
+    "text": " para",
+    "startMs": 46520,
+    "endMs": 46700,
+    "timestampMs": 46610,
+    "confidence": 1.0
+  },
+  {
+    "text": " sorrir.",
+    "startMs": 46700,
+    "endMs": 47120,
+    "timestampMs": 46910,
+    "confidence": 1.0
+  },
+  {
+    "text": " O",
+    "startMs": 47280,
+    "endMs": 47940,
+    "timestampMs": 47610,
+    "confidence": 1.0
+  },
+  {
+    "text": " melhor",
+    "startMs": 47940,
+    "endMs": 48340,
+    "timestampMs": 48140,
+    "confidence": 1.0
+  },
+  {
+    "text": " ainda",
+    "startMs": 48340,
+    "endMs": 49020,
+    "timestampMs": 48680,
+    "confidence": 1.0
+  },
+  {
+    "text": " está",
+    "startMs": 49020,
+    "endMs": 49400,
+    "timestampMs": 49210,
+    "confidence": 1.0
+  },
+  {
+    "text": " por",
+    "startMs": 49400,
+    "endMs": 49640,
+    "timestampMs": 49520,
+    "confidence": 1.0
+  },
+  {
+    "text": " vir.",
+    "startMs": 49640,
+    "endMs": 49920,
+    "timestampMs": 49780,
+    "confidence": 1.0
+  },
+  {
+    "text": " E",
+    "startMs": 49940,
+    "endMs": 50540,
+    "timestampMs": 50240,
+    "confidence": 1.0
+  },
+  {
+    "text": " vamos",
+    "startMs": 50540,
+    "endMs": 50760,
+    "timestampMs": 50650,
+    "confidence": 1.0
+  },
+  {
+    "text": " celebrar",
+    "startMs": 50760,
+    "endMs": 51300,
+    "timestampMs": 51030,
+    "confidence": 1.0
+  },
+  {
+    "text": " cada",
+    "startMs": 51300,
+    "endMs": 51740,
+    "timestampMs": 51520,
+    "confidence": 1.0
+  },
+  {
+    "text": " vitória",
+    "startMs": 51740,
+    "endMs": 52220,
+    "timestampMs": 51980,
+    "confidence": 1.0
+  },
+  {
+    "text": " juntos.",
+    "startMs": 52220,
+    "endMs": 52700,
+    "timestampMs": 52460,
+    "confidence": 1.0
+  },
+  {
+    "text": " Feliz",
+    "startMs": 53260,
+    "endMs": 53960,
+    "timestampMs": 53610,
+    "confidence": 0.999
+  },
+  {
+    "text": " Natal",
+    "startMs": 53960,
+    "endMs": 54440,
+    "timestampMs": 54200,
+    "confidence": 1.0
+  },
+  {
+    "text": " e",
+    "startMs": 54440,
+    "endMs": 54800,
+    "timestampMs": 54620,
+    "confidence": 1.0
+  },
+  {
+    "text": " um",
+    "startMs": 54800,
+    "endMs": 55000,
+    "timestampMs": 54900,
+    "confidence": 1.0
+  },
+  {
+    "text": " próspero",
+    "startMs": 55000,
+    "endMs": 55620,
+    "timestampMs": 55310,
+    "confidence": 0.998
+  },
+  {
+    "text": " ano",
+    "startMs": 55620,
+    "endMs": 55820,
+    "timestampMs": 55720,
+    "confidence": 0.816
+  },
+  {
+    "text": " novo!",
+    "startMs": 55820,
+    "endMs": 56240,
+    "timestampMs": 56030,
+    "confidence": 1.0
+  }
+]

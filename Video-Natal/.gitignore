@@ -1,0 +1,6 @@
+# mídia baixada e arquivos gerados (refazíveis pelos scripts)
+media/*.mp4
+media/*.jpg
+media/clips/
+audio/
+output/

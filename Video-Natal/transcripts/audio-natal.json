@@ -1,0 +1,790 @@
+{
+  "language": "pt",
+  "source": "/home/user/videos-web/Video-Natal/audio-natal.mp3",
+  "duration": 56.529,
+  "model": "large-v3-turbo",
+  "device": "cpu",
+  "text": "Neste Natal, nosso coração se enche de alegria e gratidão. Celebramos não apenas o fim de um ano, mas a beleza de estarmos juntos, compartilhando sonhos e dando início a novos ciclos. Cada passo que demos a pé aqui só teve sentido porque você fez parte dessa caminhada. Obrigado pela dedicação, pela confiança e por transformar o nosso dia a dia em algo tão especial. É uma alegria imensa construir um projeto cheio de propósito ao lado de pessoas tão incríveis. Que este Natal ilumine a sua casa e traga momentos inesquecíveis com quem você ama. E que o novo ano venha repleto de oportunidades, conquistas e muitos motivos para sorrir. O melhor ainda está por vir. E vamos celebrar cada vitória juntos. Feliz Natal e um próspero ano novo!",
+  "words": [
+    {
+      "word": "Neste",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.989
+    },
+    {
+      "word": "Natal,",
+      "start": 0.34,
+      "end": 0.82,
+      "probability": 0.991
+    },
+    {
+      "word": "nosso",
+      "start": 1.24,
+      "end": 1.4,
+      "probability": 1.0
+    },
+    {
+      "word": "coração",
+      "start": 1.4,
+      "end": 1.8,
+      "probability": 1.0
+    },
+    {
+      "word": "se",
+      "start": 1.8,
+      "end": 2.18,
+      "probability": 1.0
+    },
+    {
+      "word": "enche",
+      "start": 2.18,
+      "end": 2.5,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 2.5,
+      "end": 2.64,
+      "probability": 1.0
+    },
+    {
+      "word": "alegria",
+      "start": 2.64,
+      "end": 3.24,
+      "probability": 1.0
+    },
+    {
+      "word": "e",
+      "start": 3.24,
+      "end": 3.38,
+      "probability": 1.0
+    },
+    {
+      "word": "gratidão.",
+      "start": 3.38,
+      "end": 4.0,
+      "probability": 1.0
+    },
+    {
+      "word": "Celebramos",
+      "start": 4.74,
+      "end": 5.26,
+      "probability": 0.992
+    },
+    {
+      "word": "não",
+      "start": 5.26,
+      "end": 5.46,
+      "probability": 1.0
+    },
+    {
+      "word": "apenas",
+      "start": 5.46,
+      "end": 5.84,
+      "probability": 1.0
+    },
+    {
+      "word": "o",
+      "start": 5.84,
+      "end": 6.0,
+      "probability": 1.0
+    },
+    {
+      "word": "fim",
+      "start": 6.0,
+      "end": 6.24,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 6.24,
+      "end": 6.4,
+      "probability": 1.0
+    },
+    {
+      "word": "um",
+      "start": 6.4,
+      "end": 6.52,
+      "probability": 1.0
+    },
+    {
+      "word": "ano,",
+      "start": 6.52,
+      "end": 6.8,
+      "probability": 1.0
+    },
+    {
+      "word": "mas",
+      "start": 6.96,
+      "end": 7.32,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 7.32,
+      "end": 7.44,
+      "probability": 1.0
+    },
+    {
+      "word": "beleza",
+      "start": 7.44,
+      "end": 7.98,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 7.98,
+      "end": 8.2,
+      "probability": 1.0
+    },
+    {
+      "word": "estarmos",
+      "start": 8.2,
+      "end": 8.64,
+      "probability": 1.0
+    },
+    {
+      "word": "juntos,",
+      "start": 8.64,
+      "end": 9.12,
+      "probability": 1.0
+    },
+    {
+      "word": "compartilhando",
+      "start": 9.42,
+      "end": 10.22,
+      "probability": 1.0
+    },
+    {
+      "word": "sonhos",
+      "start": 10.22,
+      "end": 10.84,
+      "probability": 0.999
+    },
+    {
+      "word": "e",
+      "start": 10.84,
+      "end": 11.24,
+      "probability": 1.0
+    },
+    {
+      "word": "dando",
+      "start": 11.24,
+      "end": 11.46,
+      "probability": 1.0
+    },
+    {
+      "word": "início",
+      "start": 11.46,
+      "end": 11.92,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 11.92,
+      "end": 12.14,
+      "probability": 1.0
+    },
+    {
+      "word": "novos",
+      "start": 12.14,
+      "end": 12.5,
+      "probability": 1.0
+    },
+    {
+      "word": "ciclos.",
+      "start": 12.5,
+      "end": 13.02,
+      "probability": 1.0
+    },
+    {
+      "word": "Cada",
+      "start": 13.58,
+      "end": 14.16,
+      "probability": 1.0
+    },
+    {
+      "word": "passo",
+      "start": 14.16,
+      "end": 14.64,
+      "probability": 1.0
+    },
+    {
+      "word": "que",
+      "start": 14.64,
+      "end": 14.82,
+      "probability": 1.0
+    },
+    {
+      "word": "demos",
+      "start": 14.82,
+      "end": 15.08,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 15.08,
+      "end": 15.28,
+      "probability": 0.823
+    },
+    {
+      "word": "pé",
+      "start": 15.28,
+      "end": 15.4,
+      "probability": 0.998
+    },
+    {
+      "word": "aqui",
+      "start": 15.4,
+      "end": 15.7,
+      "probability": 1.0
+    },
+    {
+      "word": "só",
+      "start": 15.7,
+      "end": 16.16,
+      "probability": 0.98
+    },
+    {
+      "word": "teve",
+      "start": 16.16,
+      "end": 16.46,
+      "probability": 1.0
+    },
+    {
+      "word": "sentido",
+      "start": 16.46,
+      "end": 16.98,
+      "probability": 1.0
+    },
+    {
+      "word": "porque",
+      "start": 16.98,
+      "end": 17.48,
+      "probability": 1.0
+    },
+    {
+      "word": "você",
+      "start": 17.48,
+      "end": 17.94,
+      "probability": 1.0
+    },
+    {
+      "word": "fez",
+      "start": 17.94,
+      "end": 18.3,
+      "probability": 1.0
+    },
+    {
+      "word": "parte",
+      "start": 18.3,
+      "end": 18.66,
+      "probability": 1.0
+    },
+    {
+      "word": "dessa",
+      "start": 18.66,
+      "end": 18.9,
+      "probability": 0.996
+    },
+    {
+      "word": "caminhada.",
+      "start": 18.9,
+      "end": 19.5,
+      "probability": 1.0
+    },
+    {
+      "word": "Obrigado",
+      "start": 20.12,
+      "end": 20.84,
+      "probability": 1.0
+    },
+    {
+      "word": "pela",
+      "start": 20.84,
+      "end": 21.04,
+      "probability": 1.0
+    },
+    {
+      "word": "dedicação,",
+      "start": 21.04,
+      "end": 21.6,
+      "probability": 0.913
+    },
+    {
+      "word": "pela",
+      "start": 22.12,
+      "end": 22.28,
+      "probability": 1.0
+    },
+    {
+      "word": "confiança",
+      "start": 22.28,
+      "end": 23.04,
+      "probability": 1.0
+    },
+    {
+      "word": "e",
+      "start": 23.04,
+      "end": 23.5,
+      "probability": 0.998
+    },
+    {
+      "word": "por",
+      "start": 23.5,
+      "end": 23.66,
+      "probability": 1.0
+    },
+    {
+      "word": "transformar",
+      "start": 23.66,
+      "end": 24.36,
+      "probability": 1.0
+    },
+    {
+      "word": "o",
+      "start": 24.36,
+      "end": 24.48,
+      "probability": 0.997
+    },
+    {
+      "word": "nosso",
+      "start": 24.48,
+      "end": 24.66,
+      "probability": 1.0
+    },
+    {
+      "word": "dia",
+      "start": 24.66,
+      "end": 24.9,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 24.9,
+      "end": 25.1,
+      "probability": 0.967
+    },
+    {
+      "word": "dia",
+      "start": 25.1,
+      "end": 25.34,
+      "probability": 1.0
+    },
+    {
+      "word": "em",
+      "start": 25.34,
+      "end": 25.72,
+      "probability": 1.0
+    },
+    {
+      "word": "algo",
+      "start": 25.72,
+      "end": 25.96,
+      "probability": 1.0
+    },
+    {
+      "word": "tão",
+      "start": 25.96,
+      "end": 26.36,
+      "probability": 1.0
+    },
+    {
+      "word": "especial.",
+      "start": 26.36,
+      "end": 26.86,
+      "probability": 1.0
+    },
+    {
+      "word": "É",
+      "start": 26.86,
+      "end": 27.84,
+      "probability": 0.973
+    },
+    {
+      "word": "uma",
+      "start": 27.84,
+      "end": 27.98,
+      "probability": 1.0
+    },
+    {
+      "word": "alegria",
+      "start": 27.98,
+      "end": 28.36,
+      "probability": 1.0
+    },
+    {
+      "word": "imensa",
+      "start": 28.36,
+      "end": 28.96,
+      "probability": 1.0
+    },
+    {
+      "word": "construir",
+      "start": 28.96,
+      "end": 29.44,
+      "probability": 0.999
+    },
+    {
+      "word": "um",
+      "start": 29.44,
+      "end": 29.62,
+      "probability": 1.0
+    },
+    {
+      "word": "projeto",
+      "start": 29.62,
+      "end": 30.04,
+      "probability": 1.0
+    },
+    {
+      "word": "cheio",
+      "start": 30.04,
+      "end": 30.56,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 30.56,
+      "end": 30.68,
+      "probability": 1.0
+    },
+    {
+      "word": "propósito",
+      "start": 30.68,
+      "end": 31.4,
+      "probability": 1.0
+    },
+    {
+      "word": "ao",
+      "start": 31.4,
+      "end": 31.9,
+      "probability": 0.976
+    },
+    {
+      "word": "lado",
+      "start": 31.9,
+      "end": 32.06,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 32.06,
+      "end": 32.22,
+      "probability": 1.0
+    },
+    {
+      "word": "pessoas",
+      "start": 32.22,
+      "end": 32.64,
+      "probability": 1.0
+    },
+    {
+      "word": "tão",
+      "start": 32.64,
+      "end": 33.1,
+      "probability": 1.0
+    },
+    {
+      "word": "incríveis.",
+      "start": 33.1,
+      "end": 33.74,
+      "probability": 1.0
+    },
+    {
+      "word": "Que",
+      "start": 34.06,
+      "end": 34.74,
+      "probability": 1.0
+    },
+    {
+      "word": "este",
+      "start": 34.74,
+      "end": 34.98,
+      "probability": 1.0
+    },
+    {
+      "word": "Natal",
+      "start": 34.98,
+      "end": 35.48,
+      "probability": 0.998
+    },
+    {
+      "word": "ilumine",
+      "start": 35.48,
+      "end": 36.26,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 36.26,
+      "end": 36.38,
+      "probability": 1.0
+    },
+    {
+      "word": "sua",
+      "start": 36.38,
+      "end": 36.48,
+      "probability": 1.0
+    },
+    {
+      "word": "casa",
+      "start": 36.48,
+      "end": 36.92,
+      "probability": 1.0
+    },
+    {
+      "word": "e",
+      "start": 36.92,
+      "end": 37.36,
+      "probability": 1.0
+    },
+    {
+      "word": "traga",
+      "start": 37.36,
+      "end": 37.62,
+      "probability": 1.0
+    },
+    {
+      "word": "momentos",
+      "start": 37.62,
+      "end": 38.06,
+      "probability": 1.0
+    },
+    {
+      "word": "inesquecíveis",
+      "start": 38.06,
+      "end": 39.2,
+      "probability": 1.0
+    },
+    {
+      "word": "com",
+      "start": 39.2,
+      "end": 39.4,
+      "probability": 1.0
+    },
+    {
+      "word": "quem",
+      "start": 39.4,
+      "end": 39.56,
+      "probability": 1.0
+    },
+    {
+      "word": "você",
+      "start": 39.56,
+      "end": 39.84,
+      "probability": 1.0
+    },
+    {
+      "word": "ama.",
+      "start": 39.84,
+      "end": 40.16,
+      "probability": 1.0
+    },
+    {
+      "word": "E",
+      "start": 40.36,
+      "end": 40.92,
+      "probability": 1.0
+    },
+    {
+      "word": "que",
+      "start": 40.92,
+      "end": 41.02,
+      "probability": 1.0
+    },
+    {
+      "word": "o",
+      "start": 41.02,
+      "end": 41.12,
+      "probability": 1.0
+    },
+    {
+      "word": "novo",
+      "start": 41.12,
+      "end": 41.4,
+      "probability": 0.976
+    },
+    {
+      "word": "ano",
+      "start": 41.4,
+      "end": 41.74,
+      "probability": 1.0
+    },
+    {
+      "word": "venha",
+      "start": 41.74,
+      "end": 42.26,
+      "probability": 1.0
+    },
+    {
+      "word": "repleto",
+      "start": 42.26,
+      "end": 42.86,
+      "probability": 1.0
+    },
+    {
+      "word": "de",
+      "start": 42.86,
+      "end": 43.0,
+      "probability": 1.0
+    },
+    {
+      "word": "oportunidades,",
+      "start": 43.0,
+      "end": 43.88,
+      "probability": 1.0
+    },
+    {
+      "word": "conquistas",
+      "start": 44.16,
+      "end": 44.84,
+      "probability": 1.0
+    },
+    {
+      "word": "e",
+      "start": 44.84,
+      "end": 45.4,
+      "probability": 1.0
+    },
+    {
+      "word": "muitos",
+      "start": 45.4,
+      "end": 45.9,
+      "probability": 1.0
+    },
+    {
+      "word": "motivos",
+      "start": 45.9,
+      "end": 46.52,
+      "probability": 1.0
+    },
+    {
+      "word": "para",
+      "start": 46.52,
+      "end": 46.7,
+      "probability": 1.0
+    },
+    {
+      "word": "sorrir.",
+      "start": 46.7,
+      "end": 47.12,
+      "probability": 1.0
+    },
+    {
+      "word": "O",
+      "start": 47.28,
+      "end": 47.94,
+      "probability": 1.0
+    },
+    {
+      "word": "melhor",
+      "start": 47.94,
+      "end": 48.34,
+      "probability": 1.0
+    },
+    {
+      "word": "ainda",
+      "start": 48.34,
+      "end": 49.02,
+      "probability": 1.0
+    },
+    {
+      "word": "está",
+      "start": 49.02,
+      "end": 49.4,
+      "probability": 1.0
+    },
+    {
+      "word": "por",
+      "start": 49.4,
+      "end": 49.64,
+      "probability": 1.0
+    },
+    {
+      "word": "vir.",
+      "start": 49.64,
+      "end": 49.92,
+      "probability": 1.0
+    },
+    {
+      "word": "E",
+      "start": 49.94,
+      "end": 50.54,
+      "probability": 1.0
+    },
+    {
+      "word": "vamos",
+      "start": 50.54,
+      "end": 50.76,
+      "probability": 1.0
+    },
+    {
+      "word": "celebrar",
+      "start": 50.76,
+      "end": 51.3,
+      "probability": 1.0
+    },
+    {
+      "word": "cada",
+      "start": 51.3,
+      "end": 51.74,
+      "probability": 1.0
+    },
+    {
+      "word": "vitória",
+      "start": 51.74,
+      "end": 52.22,
+      "probability": 1.0
+    },
+    {
+      "word": "juntos.",
+      "start": 52.22,
+      "end": 52.7,
+      "probability": 1.0
+    },
+    {
+      "word": "Feliz",
+      "start": 53.26,
+      "end": 53.96,
+      "probability": 0.999
+    },
+    {
+      "word": "Natal",
+      "start": 53.96,
+      "end": 54.44,
+      "probability": 1.0
+    },
+    {
+      "word": "e",
+      "start": 54.44,
+      "end": 54.8,
+      "probability": 1.0
+    },
+    {
+      "word": "um",
+      "start": 54.8,
+      "end": 55.0,
+      "probability": 1.0
+    },
+    {
+      "word": "próspero",
+      "start": 55.0,
+      "end": 55.62,
+      "probability": 0.998
+    },
+    {
+      "word": "ano",
+      "start": 55.62,
+      "end": 55.82,
+      "probability": 0.816
+    },
+    {
+      "word": "novo!",
+      "start": 55.82,
+      "end": 56.24,
+      "probability": 1.0
+    }
+  ]
+}
