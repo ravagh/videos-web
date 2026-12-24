@@ -3,3 +3,5 @@ build/__pycache__/
 output/*_previa_*
 output/*_remotion_*
 props.json
+output/*_folha_*
+build/_mux.mkv

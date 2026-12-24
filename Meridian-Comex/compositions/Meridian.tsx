@@ -391,7 +391,7 @@ const S12: React.FC = () => {
     {[0, 1].map((i) => { const q = (t - click - i * 0.18) / 0.7; return q > 0 && q < 1 ? <rect key={i} x={540 - 370 - q * 90} y={790 - 95 - q * 90} width={740 + q * 180} height={190 + q * 180} rx={95 + q * 90} fill="none" stroke={YEL} strokeWidth={14} opacity={1 - q} /> : null; })}
     <G x={540} y={790} s={pop(s0 + 0.15) * tap * pulse}><rect x={-358} y={-78} width={740} height={186} rx={93} fill={DEEP} /><rect x={-370} y={-95} width={740} height={186} rx={93} fill={YEL} stroke="#fff" strokeWidth={12} /><Txt x={0} y={33} size={98} fill={NAVY}>SAIBA MAIS</Txt></G>
     <G x={cx} y={cy} s={1.5 * tap * go(o(69.3), o(69.7), 1, 0)}><path d="M0 0 V96 L24 74 L42 114 L62 105 L44 66 H78 Z" fill="#fff" stroke={NAVY} strokeWidth={8} strokeLinejoin="round" /></G>
-    <G x={540} y={990} s={pop(o(69.94))}><Txt x={0} y={0} size={60} fill="#fff">GARANTA SUA VAGA NO</Txt></G><G x={540} y={1085} s={pop(o(71.1))}><Txt x={0} y={0} size={84} w={860} fill={YEL}>PRÓXIMO EMBARQUE</Txt></G>
+    <G x={540} y={990} s={pop(o(69.94))}><Txt x={0} y={0} size={60} w={800} fill="#fff">GARANTA SUA VAGA NO</Txt></G><G x={540} y={1085} s={pop(o(71.1))}><Txt x={0} y={0} size={84} w={830} fill={YEL}>PRÓXIMO EMBARQUE</Txt></G>
     <Sea y={1650} front={false} /><G x={ship} y={1628 + Math.sin(t * 4) * 6} s={0.5} r={Math.sin(t * 3) * 2}><Ship /></G><Sea y={1660} back={false} />
     <Txt x={540} y={1262} size={27} font="Inter" weight={600} fill="#BFD9F0">Investimentos envolvem riscos, inclusive de perda do capital.</Txt>
   </>;
