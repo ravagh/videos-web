@@ -1,0 +1,188 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: sombra,Poppins SemiBold,86,&H38301204,&H0,&H38301204,&H0,0,0,0,0,100,100,0,0,1,13,0,2,120,120,70,1
+Style: fala,Poppins SemiBold,86,&H00FFFFFF,&H0,&H00401A06,&H0,0,0,0,0,100,100,0,0,1,4,0,2,120,120,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Todo grande futuro começa
+Dialogue: 1,0:00:00.00,0:00:00.32,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Todo{\c&HFFFFFF&} grande futuro começa
+Dialogue: 1,0:00:00.32,0:00:00.80,fala,,0,0,0,,{\pos(960,1016)}Todo {\c&H40A0FF&}grande{\c&HFFFFFF&} futuro começa
+Dialogue: 1,0:00:00.80,0:00:01.38,fala,,0,0,0,,{\pos(960,1016)}Todo grande {\c&H40A0FF&}futuro{\c&HFFFFFF&} começa
+Dialogue: 1,0:00:01.38,0:00:02.00,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Todo grande futuro {\c&H40A0FF&}começa{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.96,0:00:04.87,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}com a coragem de dar o primeiro passo.
+Dialogue: 1,0:00:01.96,0:00:02.24,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}com{\c&HFFFFFF&} a coragem de dar o primeiro passo.
+Dialogue: 1,0:00:02.24,0:00:02.46,fala,,0,0,0,,{\pos(960,1016)}com {\c&H40A0FF&}a{\c&HFFFFFF&} coragem de dar o primeiro passo.
+Dialogue: 1,0:00:02.46,0:00:02.90,fala,,0,0,0,,{\pos(960,1016)}com a {\c&H40A0FF&}coragem{\c&HFFFFFF&} de dar o primeiro passo.
+Dialogue: 1,0:00:02.90,0:00:03.02,fala,,0,0,0,,{\pos(960,1016)}com a coragem {\c&H40A0FF&}de{\c&HFFFFFF&} dar o primeiro passo.
+Dialogue: 1,0:00:03.02,0:00:03.22,fala,,0,0,0,,{\pos(960,1016)}com a coragem de {\c&H40A0FF&}dar{\c&HFFFFFF&} o primeiro passo.
+Dialogue: 1,0:00:03.22,0:00:03.44,fala,,0,0,0,,{\pos(960,1016)}com a coragem de dar {\c&H40A0FF&}o{\c&HFFFFFF&} primeiro passo.
+Dialogue: 1,0:00:03.44,0:00:03.88,fala,,0,0,0,,{\pos(960,1016)}com a coragem de dar o {\c&H40A0FF&}primeiro{\c&HFFFFFF&} passo.
+Dialogue: 1,0:00:03.88,0:00:04.87,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}com a coragem de dar o primeiro {\c&H40A0FF&}passo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.04,0:00:06.79,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Em 2026,
+Dialogue: 1,0:00:05.04,0:00:05.20,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Em{\c&HFFFFFF&} 2026,
+Dialogue: 1,0:00:05.20,0:00:06.79,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Em {\c&H40A0FF&}2026,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:08.95,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}iniciamos uma nova jornada.
+Dialogue: 1,0:00:06.92,0:00:07.30,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}iniciamos{\c&HFFFFFF&} uma nova jornada.
+Dialogue: 1,0:00:07.30,0:00:07.66,fala,,0,0,0,,{\pos(960,1016)}iniciamos {\c&H40A0FF&}uma{\c&HFFFFFF&} nova jornada.
+Dialogue: 1,0:00:07.66,0:00:07.96,fala,,0,0,0,,{\pos(960,1016)}iniciamos uma {\c&H40A0FF&}nova{\c&HFFFFFF&} jornada.
+Dialogue: 1,0:00:07.96,0:00:08.95,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}iniciamos uma nova {\c&H40A0FF&}jornada.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.91,0:00:11.98,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Uma jornada movida por grandes ideias,
+Dialogue: 1,0:00:08.91,0:00:09.18,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Uma{\c&HFFFFFF&} jornada movida por grandes ideias,
+Dialogue: 1,0:00:09.18,0:00:09.74,fala,,0,0,0,,{\pos(960,1016)}Uma {\c&H40A0FF&}jornada{\c&HFFFFFF&} movida por grandes ideias,
+Dialogue: 1,0:00:09.74,0:00:10.16,fala,,0,0,0,,{\pos(960,1016)}Uma jornada {\c&H40A0FF&}movida{\c&HFFFFFF&} por grandes ideias,
+Dialogue: 1,0:00:10.16,0:00:10.54,fala,,0,0,0,,{\pos(960,1016)}Uma jornada movida {\c&H40A0FF&}por{\c&HFFFFFF&} grandes ideias,
+Dialogue: 1,0:00:10.54,0:00:10.88,fala,,0,0,0,,{\pos(960,1016)}Uma jornada movida por {\c&H40A0FF&}grandes{\c&HFFFFFF&} ideias,
+Dialogue: 1,0:00:10.88,0:00:11.98,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Uma jornada movida por grandes {\c&H40A0FF&}ideias,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.94,0:00:14.85,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}novos desafios e, acima de tudo,
+Dialogue: 1,0:00:11.94,0:00:12.26,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}novos{\c&HFFFFFF&} desafios e, acima de tudo,
+Dialogue: 1,0:00:12.26,0:00:13.31,fala,,0,0,0,,{\pos(960,1016)}novos {\c&H40A0FF&}desafios{\c&HFFFFFF&} e, acima de tudo,
+Dialogue: 1,0:00:13.31,0:00:13.54,fala,,0,0,0,,{\pos(960,1016)}novos desafios {\c&H40A0FF&}e,{\c&HFFFFFF&} acima de tudo,
+Dialogue: 1,0:00:13.54,0:00:13.88,fala,,0,0,0,,{\pos(960,1016)}novos desafios e, {\c&H40A0FF&}acima{\c&HFFFFFF&} de tudo,
+Dialogue: 1,0:00:13.88,0:00:14.14,fala,,0,0,0,,{\pos(960,1016)}novos desafios e, acima {\c&H40A0FF&}de{\c&HFFFFFF&} tudo,
+Dialogue: 1,0:00:14.14,0:00:14.85,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}novos desafios e, acima de {\c&H40A0FF&}tudo,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.82,0:00:17.14,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}pela confiança no potencial das pessoas
+Dialogue: 1,0:00:14.82,0:00:14.96,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}pela{\c&HFFFFFF&} confiança no potencial das pessoas
+Dialogue: 1,0:00:14.96,0:00:15.76,fala,,0,0,0,,{\pos(960,1016)}pela {\c&H40A0FF&}confiança{\c&HFFFFFF&} no potencial das pessoas
+Dialogue: 1,0:00:15.76,0:00:15.92,fala,,0,0,0,,{\pos(960,1016)}pela confiança {\c&H40A0FF&}no{\c&HFFFFFF&} potencial das pessoas
+Dialogue: 1,0:00:15.92,0:00:16.42,fala,,0,0,0,,{\pos(960,1016)}pela confiança no {\c&H40A0FF&}potencial{\c&HFFFFFF&} das pessoas
+Dialogue: 1,0:00:16.42,0:00:16.70,fala,,0,0,0,,{\pos(960,1016)}pela confiança no potencial {\c&H40A0FF&}das{\c&HFFFFFF&} pessoas
+Dialogue: 1,0:00:16.70,0:00:17.14,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}pela confiança no potencial das {\c&H40A0FF&}pessoas{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.10,0:00:19.33,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}que fazem parte desta história.
+Dialogue: 1,0:00:17.10,0:00:17.44,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}que{\c&HFFFFFF&} fazem parte desta história.
+Dialogue: 1,0:00:17.44,0:00:17.64,fala,,0,0,0,,{\pos(960,1016)}que {\c&H40A0FF&}fazem{\c&HFFFFFF&} parte desta história.
+Dialogue: 1,0:00:17.64,0:00:18.10,fala,,0,0,0,,{\pos(960,1016)}que fazem {\c&H40A0FF&}parte{\c&HFFFFFF&} desta história.
+Dialogue: 1,0:00:18.10,0:00:18.38,fala,,0,0,0,,{\pos(960,1016)}que fazem parte {\c&H40A0FF&}desta{\c&HFFFFFF&} história.
+Dialogue: 1,0:00:18.38,0:00:19.33,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}que fazem parte desta {\c&H40A0FF&}história.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.44,0:00:22.54,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}A Interocean nasce com grandes ambições,
+Dialogue: 1,0:00:19.44,0:00:19.66,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}A{\c&HFFFFFF&} Interocean nasce com grandes ambições,
+Dialogue: 1,0:00:19.66,0:00:20.26,fala,,0,0,0,,{\pos(960,1016)}A {\c&H40A0FF&}Interocean{\c&HFFFFFF&} nasce com grandes ambições,
+Dialogue: 1,0:00:20.26,0:00:20.66,fala,,0,0,0,,{\pos(960,1016)}A Interocean {\c&H40A0FF&}nasce{\c&HFFFFFF&} com grandes ambições,
+Dialogue: 1,0:00:20.66,0:00:21.10,fala,,0,0,0,,{\pos(960,1016)}A Interocean nasce {\c&H40A0FF&}com{\c&HFFFFFF&} grandes ambições,
+Dialogue: 1,0:00:21.10,0:00:21.42,fala,,0,0,0,,{\pos(960,1016)}A Interocean nasce com {\c&H40A0FF&}grandes{\c&HFFFFFF&} ambições,
+Dialogue: 1,0:00:21.42,0:00:22.54,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}A Interocean nasce com grandes {\c&H40A0FF&}ambições,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.50,0:00:24.92,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}mas sabemos que nenhuma grande conquista
+Dialogue: 1,0:00:22.50,0:00:22.76,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}mas{\c&HFFFFFF&} sabemos que nenhuma grande conquista
+Dialogue: 1,0:00:22.76,0:00:23.10,fala,,0,0,0,,{\pos(960,1016)}mas {\c&H40A0FF&}sabemos{\c&HFFFFFF&} que nenhuma grande conquista
+Dialogue: 1,0:00:23.10,0:00:23.44,fala,,0,0,0,,{\pos(960,1016)}mas sabemos {\c&H40A0FF&}que{\c&HFFFFFF&} nenhuma grande conquista
+Dialogue: 1,0:00:23.44,0:00:23.86,fala,,0,0,0,,{\pos(960,1016)}mas sabemos que {\c&H40A0FF&}nenhuma{\c&HFFFFFF&} grande conquista
+Dialogue: 1,0:00:23.86,0:00:24.28,fala,,0,0,0,,{\pos(960,1016)}mas sabemos que nenhuma {\c&H40A0FF&}grande{\c&HFFFFFF&} conquista
+Dialogue: 1,0:00:24.28,0:00:24.92,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}mas sabemos que nenhuma grande {\c&H40A0FF&}conquista{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.88,0:00:26.81,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}é construída sozinha.
+Dialogue: 1,0:00:24.88,0:00:25.42,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}é{\c&HFFFFFF&} construída sozinha.
+Dialogue: 1,0:00:25.42,0:00:25.76,fala,,0,0,0,,{\pos(960,1016)}é {\c&H40A0FF&}construída{\c&HFFFFFF&} sozinha.
+Dialogue: 1,0:00:25.76,0:00:26.81,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}é construída {\c&H40A0FF&}sozinha.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.77,0:00:29.14,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Cada talento, cada esforço
+Dialogue: 1,0:00:26.77,0:00:27.08,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Cada{\c&HFFFFFF&} talento, cada esforço
+Dialogue: 1,0:00:27.08,0:00:28.26,fala,,0,0,0,,{\pos(960,1016)}Cada {\c&H40A0FF&}talento,{\c&HFFFFFF&} cada esforço
+Dialogue: 1,0:00:28.26,0:00:28.44,fala,,0,0,0,,{\pos(960,1016)}Cada talento, {\c&H40A0FF&}cada{\c&HFFFFFF&} esforço
+Dialogue: 1,0:00:28.44,0:00:29.14,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Cada talento, cada {\c&H40A0FF&}esforço{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.10,0:00:32.30,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}e cada contribuição serão fundamentais
+Dialogue: 1,0:00:29.10,0:00:29.50,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}e{\c&HFFFFFF&} cada contribuição serão fundamentais
+Dialogue: 1,0:00:29.50,0:00:29.98,fala,,0,0,0,,{\pos(960,1016)}e {\c&H40A0FF&}cada{\c&HFFFFFF&} contribuição serão fundamentais
+Dialogue: 1,0:00:29.98,0:00:30.72,fala,,0,0,0,,{\pos(960,1016)}e cada {\c&H40A0FF&}contribuição{\c&HFFFFFF&} serão fundamentais
+Dialogue: 1,0:00:30.72,0:00:31.44,fala,,0,0,0,,{\pos(960,1016)}e cada contribuição {\c&H40A0FF&}serão{\c&HFFFFFF&} fundamentais
+Dialogue: 1,0:00:31.44,0:00:32.30,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}e cada contribuição serão {\c&H40A0FF&}fundamentais{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.26,0:00:35.53,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}para transformar nossa visão em realidade.
+Dialogue: 1,0:00:32.26,0:00:32.60,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}para{\c&HFFFFFF&} transformar nossa visão em realidade.
+Dialogue: 1,0:00:32.60,0:00:33.26,fala,,0,0,0,,{\pos(960,1016)}para {\c&H40A0FF&}transformar{\c&HFFFFFF&} nossa visão em realidade.
+Dialogue: 1,0:00:33.26,0:00:33.50,fala,,0,0,0,,{\pos(960,1016)}para transformar {\c&H40A0FF&}nossa{\c&HFFFFFF&} visão em realidade.
+Dialogue: 1,0:00:33.50,0:00:33.98,fala,,0,0,0,,{\pos(960,1016)}para transformar nossa {\c&H40A0FF&}visão{\c&HFFFFFF&} em realidade.
+Dialogue: 1,0:00:33.98,0:00:34.42,fala,,0,0,0,,{\pos(960,1016)}para transformar nossa visão {\c&H40A0FF&}em{\c&HFFFFFF&} realidade.
+Dialogue: 1,0:00:34.42,0:00:35.53,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}para transformar nossa visão em {\c&H40A0FF&}realidade.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.70,0:00:38.89,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}2027 será um ano de crescimento,
+Dialogue: 1,0:00:35.70,0:00:36.72,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}2027{\c&HFFFFFF&} será um ano de crescimento,
+Dialogue: 1,0:00:36.72,0:00:37.12,fala,,0,0,0,,{\pos(960,1016)}2027 {\c&H40A0FF&}será{\c&HFFFFFF&} um ano de crescimento,
+Dialogue: 1,0:00:37.12,0:00:37.32,fala,,0,0,0,,{\pos(960,1016)}2027 será {\c&H40A0FF&}um{\c&HFFFFFF&} ano de crescimento,
+Dialogue: 1,0:00:37.32,0:00:37.44,fala,,0,0,0,,{\pos(960,1016)}2027 será um {\c&H40A0FF&}ano{\c&HFFFFFF&} de crescimento,
+Dialogue: 1,0:00:37.44,0:00:37.70,fala,,0,0,0,,{\pos(960,1016)}2027 será um ano {\c&H40A0FF&}de{\c&HFFFFFF&} crescimento,
+Dialogue: 1,0:00:37.70,0:00:38.89,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}2027 será um ano de {\c&H40A0FF&}crescimento,{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.88,0:00:40.68,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}oportunidades, superação
+Dialogue: 1,0:00:38.88,0:00:40.08,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}oportunidades,{\c&HFFFFFF&} superação
+Dialogue: 1,0:00:40.08,0:00:40.68,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}oportunidades, {\c&H40A0FF&}superação{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.64,0:00:43.07,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}e grandes realizações.
+Dialogue: 1,0:00:40.64,0:00:41.30,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}e{\c&HFFFFFF&} grandes realizações.
+Dialogue: 1,0:00:41.30,0:00:41.72,fala,,0,0,0,,{\pos(960,1016)}e {\c&H40A0FF&}grandes{\c&HFFFFFF&} realizações.
+Dialogue: 1,0:00:41.72,0:00:43.07,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}e grandes {\c&H40A0FF&}realizações.{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.08,0:00:45.06,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Teremos desafios pela frente,
+Dialogue: 1,0:00:43.08,0:00:43.38,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Teremos{\c&HFFFFFF&} desafios pela frente,
+Dialogue: 1,0:00:43.38,0:00:44.02,fala,,0,0,0,,{\pos(960,1016)}Teremos {\c&H40A0FF&}desafios{\c&HFFFFFF&} pela frente,
+Dialogue: 1,0:00:44.02,0:00:44.30,fala,,0,0,0,,{\pos(960,1016)}Teremos desafios {\c&H40A0FF&}pela{\c&HFFFFFF&} frente,
+Dialogue: 1,0:00:44.30,0:00:45.06,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Teremos desafios pela {\c&H40A0FF&}frente,{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.02,0:00:47.34,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}mas também teremos a oportunidade
+Dialogue: 1,0:00:45.02,0:00:45.22,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}mas{\c&HFFFFFF&} também teremos a oportunidade
+Dialogue: 1,0:00:45.22,0:00:45.86,fala,,0,0,0,,{\pos(960,1016)}mas {\c&H40A0FF&}também{\c&HFFFFFF&} teremos a oportunidade
+Dialogue: 1,0:00:45.86,0:00:46.36,fala,,0,0,0,,{\pos(960,1016)}mas também {\c&H40A0FF&}teremos{\c&HFFFFFF&} a oportunidade
+Dialogue: 1,0:00:46.36,0:00:46.58,fala,,0,0,0,,{\pos(960,1016)}mas também teremos {\c&H40A0FF&}a{\c&HFFFFFF&} oportunidade
+Dialogue: 1,0:00:46.58,0:00:47.34,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}mas também teremos a {\c&H40A0FF&}oportunidade{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.30,0:00:50.54,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}de construir algo extraordinário juntos.
+Dialogue: 1,0:00:47.30,0:00:47.70,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}de{\c&HFFFFFF&} construir algo extraordinário juntos.
+Dialogue: 1,0:00:47.70,0:00:48.02,fala,,0,0,0,,{\pos(960,1016)}de {\c&H40A0FF&}construir{\c&HFFFFFF&} algo extraordinário juntos.
+Dialogue: 1,0:00:48.02,0:00:48.38,fala,,0,0,0,,{\pos(960,1016)}de construir {\c&H40A0FF&}algo{\c&HFFFFFF&} extraordinário juntos.
+Dialogue: 1,0:00:48.38,0:00:49.86,fala,,0,0,0,,{\pos(960,1016)}de construir algo {\c&H40A0FF&}extraordinário{\c&HFFFFFF&} juntos.
+Dialogue: 1,0:00:49.86,0:00:50.54,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}de construir algo extraordinário {\c&H40A0FF&}juntos.{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.50,0:00:54.26,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Que este novo ano renove nossos sonhos,
+Dialogue: 1,0:00:50.50,0:00:51.32,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Que{\c&HFFFFFF&} este novo ano renove nossos sonhos,
+Dialogue: 1,0:00:51.32,0:00:51.70,fala,,0,0,0,,{\pos(960,1016)}Que {\c&H40A0FF&}este{\c&HFFFFFF&} novo ano renove nossos sonhos,
+Dialogue: 1,0:00:51.70,0:00:52.08,fala,,0,0,0,,{\pos(960,1016)}Que este {\c&H40A0FF&}novo{\c&HFFFFFF&} ano renove nossos sonhos,
+Dialogue: 1,0:00:52.08,0:00:52.40,fala,,0,0,0,,{\pos(960,1016)}Que este novo {\c&H40A0FF&}ano{\c&HFFFFFF&} renove nossos sonhos,
+Dialogue: 1,0:00:52.40,0:00:52.96,fala,,0,0,0,,{\pos(960,1016)}Que este novo ano {\c&H40A0FF&}renove{\c&HFFFFFF&} nossos sonhos,
+Dialogue: 1,0:00:52.96,0:00:53.30,fala,,0,0,0,,{\pos(960,1016)}Que este novo ano renove {\c&H40A0FF&}nossos{\c&HFFFFFF&} sonhos,
+Dialogue: 1,0:00:53.30,0:00:54.26,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Que este novo ano renove nossos {\c&H40A0FF&}sonhos,{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.22,0:00:55.83,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}fortaleça nossa união
+Dialogue: 1,0:00:54.22,0:00:54.82,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}fortaleça{\c&HFFFFFF&} nossa união
+Dialogue: 1,0:00:54.82,0:00:55.12,fala,,0,0,0,,{\pos(960,1016)}fortaleça {\c&H40A0FF&}nossa{\c&HFFFFFF&} união
+Dialogue: 1,0:00:55.12,0:00:55.83,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}fortaleça nossa {\c&H40A0FF&}união{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.79,0:00:59.05,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}e nos inspire a ir cada vez mais longe.
+Dialogue: 1,0:00:55.79,0:00:56.02,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}e{\c&HFFFFFF&} nos inspire a ir cada vez mais longe.
+Dialogue: 1,0:00:56.02,0:00:56.40,fala,,0,0,0,,{\pos(960,1016)}e {\c&H40A0FF&}nos{\c&HFFFFFF&} inspire a ir cada vez mais longe.
+Dialogue: 1,0:00:56.40,0:00:56.66,fala,,0,0,0,,{\pos(960,1016)}e nos {\c&H40A0FF&}inspire{\c&HFFFFFF&} a ir cada vez mais longe.
+Dialogue: 1,0:00:56.66,0:00:56.82,fala,,0,0,0,,{\pos(960,1016)}e nos inspire {\c&H40A0FF&}a{\c&HFFFFFF&} ir cada vez mais longe.
+Dialogue: 1,0:00:56.82,0:00:57.12,fala,,0,0,0,,{\pos(960,1016)}e nos inspire a {\c&H40A0FF&}ir{\c&HFFFFFF&} cada vez mais longe.
+Dialogue: 1,0:00:57.12,0:00:57.56,fala,,0,0,0,,{\pos(960,1016)}e nos inspire a ir {\c&H40A0FF&}cada{\c&HFFFFFF&} vez mais longe.
+Dialogue: 1,0:00:57.56,0:00:57.88,fala,,0,0,0,,{\pos(960,1016)}e nos inspire a ir cada {\c&H40A0FF&}vez{\c&HFFFFFF&} mais longe.
+Dialogue: 1,0:00:57.88,0:00:58.18,fala,,0,0,0,,{\pos(960,1016)}e nos inspire a ir cada vez {\c&H40A0FF&}mais{\c&HFFFFFF&} longe.
+Dialogue: 1,0:00:58.18,0:00:59.05,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}e nos inspire a ir cada vez mais {\c&H40A0FF&}longe.{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.32,0:01:01.28,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Obrigado por acreditarem neste projeto
+Dialogue: 1,0:00:59.32,0:00:59.70,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Obrigado{\c&HFFFFFF&} por acreditarem neste projeto
+Dialogue: 1,0:00:59.70,0:00:59.96,fala,,0,0,0,,{\pos(960,1016)}Obrigado {\c&H40A0FF&}por{\c&HFFFFFF&} acreditarem neste projeto
+Dialogue: 1,0:00:59.96,0:01:00.52,fala,,0,0,0,,{\pos(960,1016)}Obrigado por {\c&H40A0FF&}acreditarem{\c&HFFFFFF&} neste projeto
+Dialogue: 1,0:01:00.52,0:01:00.76,fala,,0,0,0,,{\pos(960,1016)}Obrigado por acreditarem {\c&H40A0FF&}neste{\c&HFFFFFF&} projeto
+Dialogue: 1,0:01:00.76,0:01:01.28,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Obrigado por acreditarem neste {\c&H40A0FF&}projeto{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.24,0:01:04.45,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}e por fazerem parte do início desta história.
+Dialogue: 1,0:01:01.24,0:01:01.82,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}e{\c&HFFFFFF&} por fazerem parte do início desta história.
+Dialogue: 1,0:01:01.82,0:01:02.00,fala,,0,0,0,,{\pos(960,1016)}e {\c&H40A0FF&}por{\c&HFFFFFF&} fazerem parte do início desta história.
+Dialogue: 1,0:01:02.00,0:01:02.36,fala,,0,0,0,,{\pos(960,1016)}e por {\c&H40A0FF&}fazerem{\c&HFFFFFF&} parte do início desta história.
+Dialogue: 1,0:01:02.36,0:01:02.66,fala,,0,0,0,,{\pos(960,1016)}e por fazerem {\c&H40A0FF&}parte{\c&HFFFFFF&} do início desta história.
+Dialogue: 1,0:01:02.66,0:01:02.90,fala,,0,0,0,,{\pos(960,1016)}e por fazerem parte {\c&H40A0FF&}do{\c&HFFFFFF&} início desta história.
+Dialogue: 1,0:01:02.90,0:01:03.24,fala,,0,0,0,,{\pos(960,1016)}e por fazerem parte do {\c&H40A0FF&}início{\c&HFFFFFF&} desta história.
+Dialogue: 1,0:01:03.24,0:01:03.54,fala,,0,0,0,,{\pos(960,1016)}e por fazerem parte do início {\c&H40A0FF&}desta{\c&HFFFFFF&} história.
+Dialogue: 1,0:01:03.54,0:01:04.45,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}e por fazerem parte do início desta {\c&H40A0FF&}história.{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.56,0:01:07.01,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}O futuro está à nossa frente
+Dialogue: 1,0:01:04.56,0:01:04.84,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}O{\c&HFFFFFF&} futuro está à nossa frente
+Dialogue: 1,0:01:04.84,0:01:05.20,fala,,0,0,0,,{\pos(960,1016)}O {\c&H40A0FF&}futuro{\c&HFFFFFF&} está à nossa frente
+Dialogue: 1,0:01:05.20,0:01:05.84,fala,,0,0,0,,{\pos(960,1016)}O futuro {\c&H40A0FF&}está{\c&HFFFFFF&} à nossa frente
+Dialogue: 1,0:01:05.84,0:01:06.00,fala,,0,0,0,,{\pos(960,1016)}O futuro está {\c&H40A0FF&}à{\c&HFFFFFF&} nossa frente
+Dialogue: 1,0:01:06.00,0:01:06.32,fala,,0,0,0,,{\pos(960,1016)}O futuro está à {\c&H40A0FF&}nossa{\c&HFFFFFF&} frente
+Dialogue: 1,0:01:06.32,0:01:07.01,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}O futuro está à nossa {\c&H40A0FF&}frente{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.97,0:01:09.51,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}e vamos construí-lo juntos.
+Dialogue: 1,0:01:06.97,0:01:07.40,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}e{\c&HFFFFFF&} vamos construí-lo juntos.
+Dialogue: 1,0:01:07.40,0:01:07.78,fala,,0,0,0,,{\pos(960,1016)}e {\c&H40A0FF&}vamos{\c&HFFFFFF&} construí-lo juntos.
+Dialogue: 1,0:01:07.78,0:01:08.48,fala,,0,0,0,,{\pos(960,1016)}e vamos {\c&H40A0FF&}construí-lo{\c&HFFFFFF&} juntos.
+Dialogue: 1,0:01:08.48,0:01:09.51,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}e vamos construí-lo {\c&H40A0FF&}juntos.{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.78,0:01:11.85,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Feliz 2027!
+Dialogue: 1,0:01:09.78,0:01:10.18,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Feliz{\c&HFFFFFF&} 2027!
+Dialogue: 1,0:01:10.18,0:01:11.85,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Feliz {\c&H40A0FF&}2027!{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.98,0:01:17.00,sombra,,0,0,0,,{\move(960,1032,960,1016,0,140)\blur12\fad(110,90)}Feliz Ano Novo, Equipe Interocean!
+Dialogue: 1,0:01:11.98,0:01:12.26,fala,,0,0,0,,{\move(960,1032,960,1016,0,140)\fad(110,0)}{\c&H40A0FF&}Feliz{\c&HFFFFFF&} Ano Novo, Equipe Interocean!
+Dialogue: 1,0:01:12.26,0:01:12.54,fala,,0,0,0,,{\pos(960,1016)}Feliz {\c&H40A0FF&}Ano{\c&HFFFFFF&} Novo, Equipe Interocean!
+Dialogue: 1,0:01:12.54,0:01:13.00,fala,,0,0,0,,{\pos(960,1016)}Feliz Ano {\c&H40A0FF&}Novo,{\c&HFFFFFF&} Equipe Interocean!
+Dialogue: 1,0:01:13.00,0:01:13.18,fala,,0,0,0,,{\pos(960,1016)}Feliz Ano Novo, {\c&H40A0FF&}Equipe{\c&HFFFFFF&} Interocean!
+Dialogue: 1,0:01:13.18,0:01:17.00,fala,,0,0,0,,{\pos(960,1016)\fad(0,90)}Feliz Ano Novo, Equipe {\c&H40A0FF&}Interocean!{\c&HFFFFFF&}
